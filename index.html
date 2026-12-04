@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4ecdf">
+  <meta name="description" content="עיקר היום — גיליון חדשות אישי בעברית, עם כותרות קצרות לפי נושא.">
+  <title>עיקר היום</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לחדשות</a>
+  <div class="paper">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a class="brand" href="./" aria-label="עיקר היום, דף הבית">עיקר היום</a>
+        <div class="edition-tools">
+          <span class="edition-label">גיליון לדוגמה</span>
+          <button class="quiet-button" id="preferences-button" type="button" disabled>העדפות</button>
+        </div>
+      </div>
+      <nav class="sections" aria-label="מדורי חדשות">
+        <div id="section-buttons" class="section-buttons"></div>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <h1 id="feed-title" class="visually-hidden">בשבילי</h1>
+      <p id="feed-status" class="visually-hidden" role="status"></p>
+      <div id="feed" class="edition-layout"></div>
+      <noscript><p class="feedback">יש לאפשר JavaScript כדי להציג ולסנן את הגיליון.</p></noscript>
+    </main>
+    <footer class="footer">
+      <span>עיקר היום</span>
+      <details class="credits">
+        <summary>קרדיטים לתמונות</summary>
+        <ul>
+          <li dir="ltr"><a href="https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg">Tel Aviv Skyline 02 · Ynhockey</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li dir="ltr"><a href="https://commons.wikimedia.org/wiki/File:Chip_computer_part.jpg">Chip computer part · Paolo Neo</a> · Public domain</li>
+          <li dir="ltr"><a href="https://images.nasa.gov/details-s132e012208">International Space Station · NASA</a> · Public domain</li>
+          <li dir="ltr"><a href="https://commons.wikimedia.org/wiki/File:דנקל_–_הקו_האדום,_תל_אביב-יפו,_ינואר_2025_05.jpg">Tel Aviv light rail · מקף־עברי</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        </ul>
+      </details>
+    </footer>
+  </div>
+
+  <dialog id="preferences" aria-labelledby="preferences-title">
+    <form id="preferences-form">
+      <div class="dialog-header">
+        <h2 id="preferences-title">העדפות</h2>
+        <button class="quiet-button" id="cancel-preferences" type="button">סגירה</button>
+      </div>
+      <div class="preferences-scroll">
+        <fieldset>
+          <legend>נושאים בגיליון ״בשבילי״</legend>
+          <div id="topic-options" class="topic-options"></div>
+        </fieldset>
+        <fieldset>
+          <legend>אזורי סיקור</legend>
+          <div id="region-options" class="topic-options"></div>
+        </fieldset>
+      </div>
+      <p class="storage-note">הבחירה נשמרת בדפדפן הזה.</p>
+      <button class="solid-button" type="submit">שמירת העדפות</button>
+    </form>
+  </dialog>
+</body>
+</html>
