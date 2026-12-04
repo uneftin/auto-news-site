@@ -1,8 +1,215 @@
 {
   "mode": "live",
-  "revision": 1,
-  "updatedAt": "2026-12-04T13:54:47.029Z",
+  "revision": 2,
+  "updatedAt": "2026-12-04T14:06:03.791Z",
   "stories": [
+    {
+      "id": "eisenkot-coalition-beyachad-negotiations",
+      "type": "report",
+      "topic": "politics",
+      "region": "local",
+      "kicker": "הרכבת הממשלה",
+      "eventDate": "2026-12-03",
+      "title": "שישה חברי כנסת מסיעתו של בנט החליטו לנהל מגעים עם איזנקוט בנפרד ממנו",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/21995080"
+        }
+      ],
+      "facts": [
+        {
+          "text": "בלילה שבין 2 ל־3 בדצמבר החליטו השישה להמשיך בשיחות על הקמת ממשלה בראשות גדי איזנקוט גם בלי יו״ר סיעת ביחד, נפתלי בנט.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "בחמישי בערב נפגש איזנקוט עם יאיר לפיד, אביגדור ליברמן, יאיר גולן ואיתן גינזבורג לתיאום המשך המגעים.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "בשיחות עם יהדות התורה נותרה פתוחה שאלת גיוס בני הישיבות. ח״כ יעקב אשר אמר בחמישי שהחתימה על הסכם תוכל להתקיים לכל המוקדם במוצאי שבת.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nist-post-quantum-transition-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "קלוד והצפנה",
+      "eventDate": "2026-12-03",
+      "title": "מודלים של קלוד סייעו לאנתרופיק למצוא חולשה תאורטית בשיטות הצפנה",
+      "sources": [
+        {
+          "name": "CBS News / AP",
+          "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
+        },
+        {
+          "name": "קבוצת הבדיקה לקריפטוגרפיה (CIRG)",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "name": "מכון התקנים האמריקאי (NIST)",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־30 בנובמבר פרסמה אנתרופיק ארבעה מאמרים על הצפנה ודיווחה שאת הממצאים השיגה בעזרת גרסאות של קלוד שטרם נפתחו לציבור.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "קבוצת חוקרי הצפנה שבדקה את התוצאות קבעה שכוח המחשוב הדרוש גדול בהרבה מהזמין כיום, ולכן הממצא רחוק מלאפשר פענוח מעשי של מידע המוגן בתקנים שנבדקו.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "ב־3 בדצמבר קרא מכון התקנים האמריקאי להאיץ את המעבר להצפנה עמידה למחשבים קוונטיים, תחילה במערכות חיוניות ובמערכות בסיכון גבוה.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anthropic-next-model-pretraining-delay",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "אנתרופיק · פיתוח קלוד",
+      "eventDate": "2026-11-30",
+      "title": "אנתרופיק דחתה את תחילת האימון של המודל הבא בשישה שבועות לפחות",
+      "sources": [
+        {
+          "name": "דריו אמודיי, מנכ״ל אנתרופיק",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־30 בנובמבר הודיע המנכ״ל דריו אמודיי ששלב האימון הראשוני, שתוכנן לנובמבר, נדחה לינואר כדי לחזק את ההגנה על המודל ולשפר את יכולתו לפעול לפי ההנחיות שניתנו לו.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "לדברי אמודיי, החברה מעבירה יותר ממאה עובדים טכניים נוספים מצוותי פיתוח המודלים לעבודה על בטיחות, אבטחה וניטור.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knesset-elects-yosef-elron-comptroller",
+      "type": "report",
+      "topic": "politics",
+      "region": "local",
+      "kicker": "הכנסת · ביקורת המדינה",
+      "eventDate": "2026-12-02",
+      "title": "הכנסת בחרה ביוסף אלרון למבקר המדינה",
+      "sources": [
+        {
+          "name": "משרד מבקר המדינה",
+          "url": "https://www.mevaker.gov.il/newsroom/2026-12-02"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/law/article/21979570"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־2 בדצמבר הצביעו 106 חברי כנסת בעד מינויו של שופט בית המשפט העליון בדימוס יוסף אלרון. שישה התנגדו.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "אלרון הושבע באותו יום והחל כהונה של שבע שנים כמבקר המדינה וכנציב תלונות הציבור.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcasting-law-repeal-committee",
+      "type": "report",
+      "topic": "politics",
+      "region": "local",
+      "kicker": "חקיקה · תקשורת",
+      "eventDate": "2026-12-02",
+      "title": "ההצעה לבטל את חוק השידורים עברה בוועדה לקראת ההצבעות במליאה",
+      "sources": [
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/bke0httjqg"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־2 בדצמבר אישרה הוועדה המיוחדת בראשות מירב בן ארי להעביר לקריאה שנייה ושלישית את הצעתו של איתן גינזבורג לבטל את רפורמת השידורים שנחקקה בכנסת הקודמת.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "כל ששת חברי הוועדה שהצביעו תמכו בהצעה. הקריאה השנייה והקריאה השלישית הן הצבעות נפרדות במליאת הכנסת.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dumfries-house-ai-principles",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "מדיניות בינה מלאכותית",
+      "eventDate": "2026-12-04",
+      "title": "בבריטניה פורסמו עקרונות לפיתוח בינה מלאכותית בהשתתפות אנתרופיק, גוגל ו־OpenAI",
+      "sources": [
+        {
+          "name": "קרן דיצ׳לי",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        }
+      ],
+      "facts": [
+        {
+          "text": "קרן דיצ׳לי פרסמה ב־4 בדצמבר את המסמך שגובש בעקבות מפגש שכינס המלך צ׳רלס בסקוטלנד בספטמבר. בין המשתתפים בגיבושו היו נציגים של גוגל דיפמיינד, אנתרופיק, אנבידיה ו־OpenAI.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "העקרונות עוסקים באחריות בני אדם להחלטות שמתקבלות בעזרת בינה מלאכותית ובחלוקת התועלת והעלויות של השימוש בה. הקרן מציגה אותם כמסגרת מנחה.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
     {
       "id": "israel-electricity-tariff-january-2027",
       "type": "report",
@@ -128,39 +335,6 @@
           "text": "לפי המפעילה אלקטרה אפיקים, זמני הנסיעות יישארו כרגיל.",
           "sources": [
             1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "nist-post-quantum-transition-december-2026",
-      "type": "report",
-      "topic": "technology",
-      "region": "world",
-      "kicker": "הצפנה ואבטחת מידע",
-      "eventDate": "2026-12-03",
-      "title": "מכון התקנים האמריקאי קורא להאיץ את המעבר להצפנה עמידה למחשבים קוונטיים",
-      "sources": [
-        {
-          "name": "מכון התקנים האמריקאי (NIST)",
-          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
-        },
-        {
-          "name": "ההודעה המשותפת של חברות הטכנולוגיה",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־3 בדצמבר המליץ המכון לארגונים לתת עדיפות למערכות חיוניות ולמערכות ברמת סיכון גבוהה כשהם עוברים לתקני ההצפנה החדשים.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "יום קודם לכן פרסמו חברות ובהן אפל, גוגל ומיקרוסופט הודעה משותפת התומכת בהאצת המעבר.",
-          "sources": [
-            2
           ]
         }
       ]
