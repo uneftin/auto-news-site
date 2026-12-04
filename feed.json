@@ -1,128 +1,167 @@
 {
-  "revision": 0,
-  "mode": "demo",
+  "mode": "live",
+  "revision": 1,
+  "updatedAt": "2026-12-04T13:54:47.029Z",
   "stories": [
     {
-      "id": "city-transport",
+      "id": "israel-electricity-tariff-january-2027",
       "type": "report",
-      "topic": "transport",
+      "topic": "consumer",
       "region": "local",
-      "kicker": "כאן בארץ",
-      "title": "איך תחבורה ציבורית משנה את פני העיר",
-      "image": {
-        "src": "assets/photos/tel-aviv.jpg",
-        "alt": "קו הרקיע של תל אביב ובנייני העיר"
-      },
-      "facts": [
-        {
-          "text": "ממדרכות ושבילי אופניים ועד לרכבת הקלה, כך אפשר לחשוב מחדש על הדרך שבה אנחנו מתניידים בעיר.",
-          "sources": [
-            1
-          ]
-        }
-      ],
+      "kicker": "חשבון החשמל",
+      "eventDate": "2026-12-03",
+      "title": "תעריף החשמל יעלה ב־2.17% ב־1 בינואר",
       "sources": [
         {
-          "name": "עיריית תל אביב–יפו",
-          "url": "https://www.tel-aviv.gov.il/About/Pages/transportation.aspx"
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/business/article/21991681"
+        },
+        {
+          "name": "N12",
+          "url": "https://www.mako.co.il/news-money/consumer/Article-dd0edc7942c32a1026.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי רשות החשמל, העדכון בינואר 2027 יוסיף כ־8.60 שקלים לחודש לחשבון של משק בית עם צריכת חשמל ממוצעת.",
+          "sources": [
+            1,
+            2
+          ]
         }
       ]
     },
     {
-      "id": "processors",
+      "id": "riemann-holtz-december-preprint",
       "type": "report",
       "topic": "technology",
-      "kicker": "חדשות הטכנולוגיה",
-      "title": "מה קורה בתוך השבבים שמניעים את המחשבים שלנו?",
-      "image": {
-        "src": "assets/photos/chip.jpg",
-        "alt": "רכיב אלקטרוני על מעגל מודפס"
-      },
+      "region": "world",
+      "kicker": "בינה מלאכותית ומתמטיקה",
+      "eventDate": "2026-12-02",
+      "title": "מאמר חדש מציג חלק מהדרך להוכחת השערת רימן שנכתבה בעזרת קלוד",
+      "sources": [
+        {
+          "name": "אולגה הולץ ב־arXiv",
+          "url": "https://arxiv.org/abs/2612.03144"
+        },
+        {
+          "name": "המתמטיקאי לוונט אלפגה",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "name": "קהילות Lean ו־Mathlib",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        }
+      ],
       "facts": [
         {
-          "text": "מדריך קצר לתפקיד של מעבדים ולדרך שבה השבבים הפכו לחלק כמעט מכל מכשיר שאנחנו משתמשים בו.",
+          "text": "ב־2 בדצמבר פרסמה המתמטיקאית אולגה הולץ מאמר בן שישה עמודים על ההוכחה. היא מציינת שאחת ההערכות המתמטיות הנחוצות להשלמת הטיעון נשארת מחוץ למאמר.",
           "sources": [
             1
           ]
-        }
-      ],
-      "sources": [
+        },
         {
-          "name": "מוזיאון תולדות המחשוב",
-          "url": "https://www.computerhistory.org/siliconengine/"
+          "text": "המתמטיקאי לוונט אלפגה מתאר כיצד פיתח את ההוכחה בעזרת מודל הבינה המלאכותית קלוד.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "אלפגה פרסם את ההוכחה ב־20 בנובמבר. למחרת הודיעו צוותי Lean ו־Mathlib שבדקו במחשב גם את נוסח ההשערה וגם את ההוכחה ואישרו את שניהם.",
+          "sources": [
+            3
+          ]
         }
       ]
     },
     {
-      "id": "space-station",
+      "id": "israel-cbs-september-wages-2026",
       "type": "report",
-      "topic": "science",
-      "kicker": "עדכון מהחלל",
-      "title": "מה חוקרים על סיפון תחנת החלל הבינלאומית?",
-      "image": {
-        "src": "assets/photos/station.jpg",
-        "alt": "תחנת החלל הבינלאומית מעל כדור הארץ"
-      },
+      "topic": "labor",
+      "region": "local",
+      "kicker": "שכר ותעסוקה",
+      "eventDate": "2026-12-03",
+      "title": "השכר הממוצע למשרת שכיר של עובד ישראלי הגיע ל־14,528 שקל בספטמבר",
+      "sources": [
+        {
+          "name": "הלשכה המרכזית לסטטיסטיקה",
+          "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/390/26_26_390b.pdf"
+        }
+      ],
       "facts": [
         {
-          "text": "בתחנת החלל חוקרים איך הגוף וחומרים שונים מגיבים לשהייה בתנאי מיקרו־כבידה.",
+          "text": "לפי נתוני הלמ״ס שפורסמו ב־3 בדצמבר, השכר הממוצע ברוטו למשרת שכיר של עובד ישראלי עלה ב־3.9% לעומת ספטמבר 2025.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לאחר ניכוי העלייה במחירים, השכר הממוצע עלה ב־2.2% באותה תקופה.",
           "sources": [
             1
           ]
         }
-      ],
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/international-space-station/"
-        }
       ]
     },
     {
-      "id": "red-line",
+      "id": "rishon-lezion-hanukkah-bus-diversions-2026",
       "type": "report",
       "topic": "transport",
       "region": "local",
-      "kicker": "תחבורה בעיר",
-      "title": "הקו האדום, מתחנה לתחנה",
-      "image": {
-        "src": "assets/photos/tram.jpg",
-        "alt": "קרון של הקו האדום של הרכבת הקלה בתל אביב"
-      },
+      "kicker": "תחבורה בחנוכה",
+      "eventDate": "2026-12-03",
+      "title": "בראשון לציון, קווים 182 ו־284 ישנו מסלול בחנוכה",
+      "sources": [
+        {
+          "name": "ice",
+          "url": "https://www.ice.co.il/auto/news/article/1140098"
+        }
+      ],
       "facts": [
         {
-          "text": "מבט על המסלול, החיבורים ותחנות הרכבת הקלה בגוש דן.",
+          "text": "מיום ראשון, 6 בדצמבר, עד יום חמישי, 10 בדצמבר, שני הקווים ייסעו בשדרות משה דיין בשני הכיוונים וידלגו על התחנות ליד קניון הזהב ומתחם שבעת הכוכבים.",
           "sources": [
             1
           ]
-        }
-      ],
-      "sources": [
+        },
         {
-          "name": "עיריית תל אביב–יפו",
-          "url": "https://www.tel-aviv.gov.il/Residents/Transportation/Pages/masstransporttrain.aspx"
+          "text": "לפי המפעילה אלקטרה אפיקים, זמני הנסיעות יישארו כרגיל.",
+          "sources": [
+            1
+          ]
         }
       ]
     },
     {
-      "id": "earth-observation",
+      "id": "nist-post-quantum-transition-december-2026",
       "type": "report",
-      "topic": "environment",
+      "topic": "technology",
       "region": "world",
-      "kicker": "בעולם",
-      "title": "איך לוויינים עוזרים לעקוב אחר שינויים בכדור הארץ",
+      "kicker": "הצפנה ואבטחת מידע",
+      "eventDate": "2026-12-03",
+      "title": "מכון התקנים האמריקאי קורא להאיץ את המעבר להצפנה עמידה למחשבים קוונטיים",
+      "sources": [
+        {
+          "name": "מכון התקנים האמריקאי (NIST)",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        },
+        {
+          "name": "ההודעה המשותפת של חברות הטכנולוגיה",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        }
+      ],
       "facts": [
         {
-          "text": "תצפיות מהחלל מספקות מידע על היבשה, האוקיינוסים והאטמוספרה לאורך זמן.",
+          "text": "ב־3 בדצמבר המליץ המכון לארגונים לתת עדיפות למערכות חיוניות ולמערכות ברמת סיכון גבוהה כשהם עוברים לתקני ההצפנה החדשים.",
           "sources": [
             1
           ]
-        }
-      ],
-      "sources": [
+        },
         {
-          "name": "NASA Earthdata",
-          "url": "https://www.earthdata.nasa.gov/"
+          "text": "יום קודם לכן פרסמו חברות ובהן אפל, גוגל ומיקרוסופט הודעה משותפת התומכת בהאצת המעבר.",
+          "sources": [
+            2
+          ]
         }
       ]
     }
