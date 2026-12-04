@@ -1,0 +1,130 @@
+{
+  "revision": 0,
+  "mode": "demo",
+  "stories": [
+    {
+      "id": "city-transport",
+      "type": "report",
+      "topic": "transport",
+      "region": "local",
+      "kicker": "כאן בארץ",
+      "title": "איך תחבורה ציבורית משנה את פני העיר",
+      "image": {
+        "src": "assets/photos/tel-aviv.jpg",
+        "alt": "קו הרקיע של תל אביב ובנייני העיר"
+      },
+      "facts": [
+        {
+          "text": "ממדרכות ושבילי אופניים ועד לרכבת הקלה, כך אפשר לחשוב מחדש על הדרך שבה אנחנו מתניידים בעיר.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "עיריית תל אביב–יפו",
+          "url": "https://www.tel-aviv.gov.il/About/Pages/transportation.aspx"
+        }
+      ]
+    },
+    {
+      "id": "processors",
+      "type": "report",
+      "topic": "technology",
+      "kicker": "חדשות הטכנולוגיה",
+      "title": "מה קורה בתוך השבבים שמניעים את המחשבים שלנו?",
+      "image": {
+        "src": "assets/photos/chip.jpg",
+        "alt": "רכיב אלקטרוני על מעגל מודפס"
+      },
+      "facts": [
+        {
+          "text": "מדריך קצר לתפקיד של מעבדים ולדרך שבה השבבים הפכו לחלק כמעט מכל מכשיר שאנחנו משתמשים בו.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "מוזיאון תולדות המחשוב",
+          "url": "https://www.computerhistory.org/siliconengine/"
+        }
+      ]
+    },
+    {
+      "id": "space-station",
+      "type": "report",
+      "topic": "science",
+      "kicker": "עדכון מהחלל",
+      "title": "מה חוקרים על סיפון תחנת החלל הבינלאומית?",
+      "image": {
+        "src": "assets/photos/station.jpg",
+        "alt": "תחנת החלל הבינלאומית מעל כדור הארץ"
+      },
+      "facts": [
+        {
+          "text": "בתחנת החלל חוקרים איך הגוף וחומרים שונים מגיבים לשהייה בתנאי מיקרו־כבידה.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/international-space-station/"
+        }
+      ]
+    },
+    {
+      "id": "red-line",
+      "type": "report",
+      "topic": "transport",
+      "region": "local",
+      "kicker": "תחבורה בעיר",
+      "title": "הקו האדום, מתחנה לתחנה",
+      "image": {
+        "src": "assets/photos/tram.jpg",
+        "alt": "קרון של הקו האדום של הרכבת הקלה בתל אביב"
+      },
+      "facts": [
+        {
+          "text": "מבט על המסלול, החיבורים ותחנות הרכבת הקלה בגוש דן.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "עיריית תל אביב–יפו",
+          "url": "https://www.tel-aviv.gov.il/Residents/Transportation/Pages/masstransporttrain.aspx"
+        }
+      ]
+    },
+    {
+      "id": "earth-observation",
+      "type": "report",
+      "topic": "environment",
+      "region": "world",
+      "kicker": "בעולם",
+      "title": "איך לוויינים עוזרים לעקוב אחר שינויים בכדור הארץ",
+      "facts": [
+        {
+          "text": "תצפיות מהחלל מספקות מידע על היבשה, האוקיינוסים והאטמוספרה לאורך זמן.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "NASA Earthdata",
+          "url": "https://www.earthdata.nasa.gov/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-import { regions, stories, topics } from "./edition.js";
+import { validateEdition } from "./feed-schema.js";
+import { regions, topics } from "./edition.js";
 
 const storageKey = "ikar-hayom.preferences";
 const legacyStorageKey = "ikar-hayom.topics";
@@ -20,6 +21,7 @@ const preferencesButton = document.querySelector("#preferences-button");
 const preferencesForm = document.querySelector("#preferences-form");
 const storageNote = document.querySelector(".storage-note");
 
+let stories = [];
 let activeSection = "personal";
 let selectedOptions = readPreferences();
 
@@ -100,12 +102,20 @@ function renderStory(story, isFeatured) {
   const copy = element("div", "story-copy");
   copy.append(element("p", "kicker", story.kicker));
   copy.append(element(isFeatured ? "h2" : "h3", "story-title", story.title));
-  if (isFeatured) copy.append(element("p", "story-summary", story.summary));
-
-  const link = element("a", "source-link", `לקריאה במקור · ${story.source}`);
-  link.href = story.url;
-  link.setAttribute("aria-label", `לקריאה במקור · ${story.title} · ${story.source}`);
-  copy.append(link);
+  const content = isFeatured ? copy : element("details");
+  if (!isFeatured) content.append(element("summary", "", "פרטים ומקורות"));
+  if (story.eventDate) content.append(element("small", "", "תאריך האירוע · " + story.eventDate));
+  for (const fact of story.facts) {
+    const line = element("p", "story-fact", fact.text);
+    for (const number of fact.sources) {
+      const source = story.sources[number - 1];
+      const link = element("a", "source-link", source.name);
+      link.href = source.url;
+      line.append(" ", link);
+    }
+    content.append(line);
+  }
+  if (!isFeatured) copy.append(content);
   article.append(copy);
   return article;
 }
@@ -157,4 +167,22 @@ preferencesForm.addEventListener("submit", (event) => {
   preferencesButton.focus();
 });
 
-showSection(activeSection);
+async function loadEdition() {
+  try {
+    const response = await fetch("./feed.json", { cache: "no-cache" });
+    if (!response.ok) throw new Error("Failed to load edition");
+    const edition = await response.json();
+    validateEdition(edition);
+    stories = edition.stories;
+    document.querySelector(".edition-label").textContent = edition.mode === "demo"
+      ? "גיליון לדוגמה"
+      : "עודכן " + new Date(edition.updatedAt).toLocaleString("he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "short", timeStyle: "short" });
+    showSection(activeSection);
+  } catch {
+    feed.replaceChildren(element("p", "feedback", "טעינת הגיליון נכשלה. אפשר לנסות שוב."));
+    const retry = element("button", "quiet-button", "ניסיון נוסף");
+    retry.addEventListener("click", loadEdition);
+    feed.append(retry);
+  }
+}
+loadEdition();
