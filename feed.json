@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "revision": 3,
-  "updatedAt": "2026-12-06T17:44:12.594Z",
+  "revision": 4,
+  "updatedAt": "2026-12-06T20:06:34.975Z",
   "stories": [
     {
       "id": "eisenkot-coalition-beyachad-negotiations",
@@ -10,29 +10,147 @@
       "region": "local",
       "kicker": "הרכבת הממשלה",
       "eventDate": "2026-12-06",
-      "title": "איזנקוט המשיך במגעים להרכבת ממשלה ביום האחרון למנדט",
-      "sources": [
-        {
-          "name": "חדשות 12",
-          "url": "https://www.mako.co.il/news-politics/2026_q4/liveblog-74a123b93d842a1026.htm"
-        },
-        {
-          "name": "וואלה",
-          "url": "https://www.walla.co.il/news/politics/383964703"
-        }
-      ],
+      "title": "איזנקוט הודיע לנשיא כי עלה בידו להרכיב ממשלה",
       "facts": [
         {
-          "text": "ב־6 בדצמבר נמשכו המגעים עם יהדות התורה על מתווה גיוס בני הישיבות. המועד שנקבע לגדי איזנקוט להודיע שהרכיב ממשלה היה בחצות שבין 6 ל־7 בדצמבר.",
+          "text": "גדי איזנקוט הודיע ב־6 בדצמבר לנשיא יצחק הרצוג כי יביא לאישור הכנסת את הממשלה ה־38.",
           "sources": [
             1
           ]
         },
         {
-          "text": "מפלגת ישר הודיעה שששת חברי הכנסת מסיעת ביחד שניהלו מגעים בנפרד מנפתלי בנט מתכוונים להתמזג איתה. אם המיזוג יושלם, סיעת ישר תמנה 27 חברי כנסת.",
+          "text": "לאחר שיושב ראש הכנסת יודיע על כך למליאה, הכנסת תידרש לקיים הצבעת אמון בתוך שבעה ימים.",
           "sources": [
             2
           ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "חדשות 12",
+          "url": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+        }
+      ]
+    },
+    {
+      "id": "gaza-hamas-military-chief-sabih-killed-december-2026",
+      "type": "report",
+      "topic": "security",
+      "region": "local",
+      "kicker": "רצועת עזה",
+      "eventDate": "2026-12-06",
+      "title": "ראש הזרוע הצבאית של חמאס נהרג בתקיפה ישראלית בעיר עזה",
+      "facts": [
+        {
+          "text": "צה״ל הודיע שנאפז סביח נהרג בתקיפה לפנות בוקר ב־6 בדצמבר.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "הזרוע הצבאית של חמאס אישרה את מותו, וחמאס מסר כי שלושה ממפקדיו נהרגו גם הם.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "לפי גורמים בבית החולים שיפא, שישה בני אדם נהרגו בסך הכול בתקיפה.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bkills%2Bchief%2Bof%2BHamas%2Barmed%2Bwing%2Bin%2BGaza%2Bstrike/27441061.html"
+        }
+      ]
+    },
+    {
+      "id": "israel-cyber-directorate-post-quantum-preparation",
+      "type": "report",
+      "topic": "technology",
+      "region": "local",
+      "kicker": "אבטחת מידע · ישראל",
+      "eventDate": "2026-12-05",
+      "title": "מערך הסייבר קרא להאיץ את ההיערכות להצפנה עמידה למחשבים קוונטיים",
+      "facts": [
+        {
+          "text": "מערך הסייבר הלאומי הודיע שהוא מגבש תוכנית להאצת ההיערכות בתשתיות קריטיות, במשרדי ממשלה ובארגונים חיוניים.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "ב־5 בדצמבר דיווחו אנתרופיק ו־OpenAI שחוקריהן מצאו בנפרד חולשות בחלק משיטות ההצפנה הקיימות בעת בדיקת מודלים שטרם פורסמו.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "לדברי החברות, הממצאים אינם נוגעים לתקני ההצפנה העמידה למחשבים קוונטיים של מכון התקנים האמריקאי.",
+          "sources": [
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "מערך הסייבר הלאומי",
+          "url": "https://www.gov.il/he/pages/quantum061226"
+        },
+        {
+          "name": "כלכליסט / CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/sjivkofe7g"
+        },
+        {
+          "name": "אנתרופיק ו־OpenAI",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "coastal-plain-flooding-december-6-2026",
+      "type": "report",
+      "topic": "weather",
+      "region": "local",
+      "kicker": "גשמים והצפות",
+      "eventDate": "2026-12-06",
+      "title": "גשמים עזים גרמו להצפות במישור החוף",
+      "facts": [
+        {
+          "text": "ב־6 בדצמבר הוצפה דרך נמיר בתל אביב בעקבות הגשם.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "סמוך לחדרה חילצו צוותי כיבוי שני אנשים מרכב שנלכד בהצפה.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.co.il/news/weather/israel-stormy-weather"
+        },
+        {
+          "name": "היום",
+          "url": "https://www.israelhayom.co.il/weather/article/22004597"
         }
       ]
     },
