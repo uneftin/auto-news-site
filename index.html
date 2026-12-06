@@ -22,14 +22,23 @@
           <button class="quiet-button" id="preferences-button" type="button" disabled>העדפות</button>
         </div>
       </div>
-      <nav class="sections" aria-label="מדורי חדשות">
-        <div id="section-buttons" class="section-buttons"></div>
+      <nav class="sections" aria-label="מדורי הגיליון">
+        <div id="section-buttons" class="section-buttons">
+          <a id="background-link" class="section-button" href="#background" hidden>רקע והסברים</a>
+        </div>
       </nav>
     </header>
     <main id="main" tabindex="-1">
       <h1 id="feed-title" class="visually-hidden">בשבילי</h1>
       <p id="feed-status" class="visually-hidden" role="status"></p>
-      <div id="feed" class="edition-layout"></div>
+      <section aria-labelledby="headlines-title">
+        <h2 id="headlines-title" class="section-heading">החדשות המרכזיות</h2>
+        <div id="feed" class="edition-layout"></div>
+      </section>
+      <section id="background" class="background" aria-labelledby="background-title" hidden>
+        <h2 id="background-title" class="section-heading">רקע והסברים</h2>
+        <div id="background-stories" class="background-stories"></div>
+      </section>
       <noscript><p class="feedback">יש לאפשר JavaScript כדי להציג ולסנן את הגיליון.</p></noscript>
     </main>
     <footer class="footer">

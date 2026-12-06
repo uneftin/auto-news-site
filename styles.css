@@ -127,6 +127,12 @@ main:focus { outline: none; }
 }
 
 .section-button:hover { border-color: var(--accent); }
+.section-button[href] {
+  align-content: center;
+  color: var(--accent);
+  text-decoration: none;
+}
+
 .section-button[aria-pressed="true"], .solid-button {
   border: 1px solid var(--accent);
   background: var(--accent);
@@ -141,11 +147,17 @@ main:focus { outline: none; }
 
 .solid-button:hover { background: var(--accent-dark); }
 
+.section-heading {
+  margin-block: 0;
+  padding-block-start: 1rem;
+  font: 850 clamp(1.35rem, 2.35vw, 2rem)/1.15 var(--headline);
+}
+
 .edition-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
   gap: clamp(1rem, 2.4vw, 2.4rem);
-  padding-block: clamp(1.2rem, 3.2vw, 2.7rem);
+  padding-block: .85rem clamp(1.2rem, 3.2vw, 2.7rem);
 }
 
 .edition-layout.single-story { grid-template-columns: minmax(0, 48rem); }
@@ -220,6 +232,16 @@ main:focus { outline: none; }
 }
 
 .brief .source-link { font-size: .82rem; margin-block-start: .38rem; }
+
+.background {
+  border-block-start: 1px solid var(--strong-rule);
+  padding-block-end: 1rem;
+}
+
+.background-stories {
+  max-width: 48rem;
+  margin-block-start: 1rem;
+}
 
 .feedback {
   grid-column: 1 / -1;

@@ -16,6 +16,9 @@ const sectionButtons = document.querySelector("#section-buttons");
 const feed = document.querySelector("#feed");
 const feedTitle = document.querySelector("#feed-title");
 const feedStatus = document.querySelector("#feed-status");
+const background = document.querySelector("#background");
+const backgroundStories = document.querySelector("#background-stories");
+const backgroundLink = document.querySelector("#background-link");
 const preferences = document.querySelector("#preferences");
 const preferencesButton = document.querySelector("#preferences-button");
 const preferencesForm = document.querySelector("#preferences-form");
@@ -60,20 +63,25 @@ function showSection(id) {
     button.setAttribute("aria-pressed", String(button.dataset.section === id));
   }
   feedTitle.textContent = section.label;
-  feedStatus.textContent = filtered.length
-    ? `${section.label} · ${filtered.length} כותרות`
-    : `${section.label} · אין כותרות להצגה`;
-  feed.replaceChildren();
+  const headlines = filtered.filter((story) => story.type === "report");
+  const explainers = filtered.filter((story) => story.type === "explainer");
+  feedStatus.textContent = `${section.label} · ${headlines.length} ידיעות · ${explainers.length} כתבות רקע`;
+  backgroundStories.replaceChildren(...explainers.map((story) => renderStory(story, false)));
+  background.hidden = explainers.length === 0;
+  backgroundLink.hidden = background.hidden;
 
-  const [featured, ...otherStories] = filtered;
+  feed.replaceChildren();
+  const [featured, ...otherStories] = headlines;
   feed.classList.toggle("single-story", otherStories.length === 0);
   if (!featured) {
     const empty = element("div", "feedback");
-    empty.append(element("p", "", "אין בגיליון הנוכחי כותרות שתואמות את ההעדפות שלך."));
-    const edit = element("button", "solid-button", "פתיחת העדפות");
-    edit.type = "button";
-    edit.addEventListener("click", openPreferences);
-    empty.append(edit);
+    empty.append(element("p", "", "אין ידיעות במדור הזה בגיליון הנוכחי."));
+    if (!section.field) {
+      const edit = element("button", "solid-button", "פתיחת העדפות");
+      edit.type = "button";
+      edit.addEventListener("click", openPreferences);
+      empty.append(edit);
+    }
     feed.append(empty);
     return;
   }
@@ -101,7 +109,7 @@ function renderStory(story, isFeatured) {
 
   const copy = element("div", "story-copy");
   copy.append(element("p", "kicker", story.kicker));
-  copy.append(element(isFeatured ? "h2" : "h3", "story-title", story.title));
+  copy.append(element("h3", "story-title", story.title));
   const content = isFeatured ? copy : element("details");
   if (!isFeatured) content.append(element("summary", "", "פרטים ומקורות"));
   if (story.eventDate) content.append(element("small", "", "תאריך האירוע · " + story.eventDate));
@@ -134,6 +142,7 @@ for (const section of sections) {
   button.addEventListener("click", () => showSection(section.id));
   sectionButtons.append(button);
 }
+sectionButtons.append(backgroundLink);
 
 function renderPreferenceOptions(selector, options) {
   const container = document.querySelector(selector);

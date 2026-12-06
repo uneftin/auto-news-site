@@ -51,10 +51,12 @@ export function validateEdition(edition) {
     ids.add(s.id);
     requireValue(text(s.title) && !titles.has(normalizedTitle(s.title)), "Missing or duplicated headline");
     titles.add(normalizedTitle(s.title));
-    requireValue(s.type === "report" && text(s.kicker), "Factual report required");
+    requireValue(["report", "explainer"].includes(s.type) && text(s.kicker), "Factual report or explainer required");
     requireValue(topics.some(t => t.id === s.topic), "Unknown topic");
     requireValue(!s.region || regions.some(r => r.id === s.region), "Unknown region");
-    if (live) requireValue(validDay(s.eventDate), "Invalid event date");
+    if (live && (s.type === "report" || s.eventDate !== undefined)) {
+      requireValue(validDay(s.eventDate), "Invalid event date");
+    }
     if (s.image) requireValue(/^assets\/photos\/[\w-]+\.jpg$/.test(s.image.src) && text(s.image.alt), "Invalid image");
     requireValue(Array.isArray(s.sources) && s.sources.length > 0, "Sources required");
     const urls = new Set();
