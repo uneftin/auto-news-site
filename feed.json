@@ -1,38 +1,267 @@
 {
   "mode": "live",
-  "revision": 4,
-  "updatedAt": "2026-12-06T20:06:34.975Z",
+  "revision": 5,
+  "updatedAt": "2026-12-08T09:00:42.934Z",
   "stories": [
     {
       "id": "eisenkot-coalition-beyachad-negotiations",
-      "type": "report",
       "topic": "politics",
       "region": "local",
       "kicker": "הרכבת הממשלה",
-      "eventDate": "2026-12-06",
-      "title": "איזנקוט הודיע לנשיא כי עלה בידו להרכיב ממשלה",
+      "eventDate": "2026-12-07",
+      "title": "הכנסת נדרשת להצביע על ממשלת איזנקוט עד 14 בדצמבר",
+      "type": "report",
+      "sources": [
+        {
+          "name": "בית הנשיא",
+          "url": "https://www.president.gov.il/%D7%97%D7%B4%D7%9B-%D7%92%D7%93%D7%99-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%94%D7%95%D7%93%D7%99%D7%A2-%D7%9C%D7%A0%D7%A9%D7%99%D7%90-%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94-%D7%9B%D7%99-%D7%A2/"
+        },
+        {
+          "name": "ערוץ הכנסת",
+          "url": "https://www.youtube.com/watch?v=MXw1t5swmL4"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
+        }
+      ],
       "facts": [
         {
-          "text": "גדי איזנקוט הודיע ב־6 בדצמבר לנשיא יצחק הרצוג כי יביא לאישור הכנסת את הממשלה ה־38.",
+          "text": "ב־6 בדצמבר הודיע גדי איזנקוט לנשיא יצחק הרצוג כי עלה בידו להרכיב ממשלה.",
           "sources": [
             1
           ]
         },
         {
-          "text": "לאחר שיושב ראש הכנסת יודיע על כך למליאה, הכנסת תידרש לקיים הצבעת אמון בתוך שבעה ימים.",
+          "text": "למחרת מסר יו״ר הכנסת מתן כהנא את ההודעה למליאה, והבהיר שהישיבה לכינון הממשלה צריכה להתקיים עד יום שני, 14 בדצמבר.",
+          "sources": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judicial-selection-repeal-bills-december-2026",
+      "topic": "law-crime",
+      "region": "local",
+      "kicker": "חקיקה · בחירת שופטים",
+      "eventDate": "2026-12-07",
+      "title": "ההצעות לבטל את השינויים בבחירת שופטים הונחו להצבעה סופית",
+      "type": "report",
+      "sources": [
+        {
+          "name": "חדשות 12",
+          "url": "https://www.mako.co.il/special-mako-news/liveblog-015b59f785f42a1026.htm"
+        },
+        {
+          "name": "תיעוד מליאת הכנסת",
+          "url": "https://www.polyfact.com/videos/il-knesset-96515-vod"
+        },
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/sj86ejhkqe"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־7 בדצמבר אישרה ועדה מיוחדת של הכנסת את שתי הצעות הביטול ברוב של תשעה מול שישה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "ההצעות מבקשות לבטל את השינויים בהרכב הוועדה לבחירת שופטים ובאופן קבלת ההחלטות בה.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "שתי ההצעות הונחו באותו יום על שולחן המליאה לקריאה שנייה ושלישית.",
           "sources": [
             2
           ]
         }
-      ],
+      ]
+    },
+    {
+      "id": "finance-committee-health-and-farm-compensation-december-2026",
+      "topic": "economy",
+      "region": "local",
+      "kicker": "תקציב המדינה",
+      "eventDate": "2026-12-07",
+      "title": "ועדת הכספים אישרה תקציב לפיצוי חקלאים והתחייבויות למיזמי בריאות",
+      "type": "report",
       "sources": [
         {
-          "name": "חדשות 12",
-          "url": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm"
+          "name": "ערוץ הכלכלה",
+          "url": "https://tv10.co.il/news/israel/128288/"
         },
         {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+          "name": "ערוץ 14",
+          "url": "https://www.c14.co.il/article/1830170"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ועדת הכספים הזמנית אישרה ב־7 בדצמבר 45 מיליון שקל למסלול פיצוי לחקלאים שנפגעו במבצע ״שאגת הארי״ ולא נכללו במתווה מס רכוש.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "הוועדה אישרה גם הרשאה להתחייב בסך 340 מיליון שקל למיזמי פיתוח ומיגון במערכת הבריאות, ובהם תכנון בית החולים פרס בנגב.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smooth-four-dimensional-poincare-formal-verification",
+      "topic": "science",
+      "region": "world",
+      "kicker": "בינה מלאכותית ומתמטיקה",
+      "eventDate": "2026-12-07",
+      "title": "הפרכה ממוחשבת של השערת פואנקרה החלקה בארבעה ממדים עברה אימות עצמאי",
+      "type": "report",
+      "sources": [
+        {
+          "name": "OpenAI · מאגר המחקר",
+          "url": "https://github.com/openai/math/commit/231fff3d"
+        },
+        {
+          "name": "Go Check Yourself · דוח אימות",
+          "url": "https://gocheckyourself.org/open-problems/poincare/gcy-audit/"
+        },
+        {
+          "name": "Google DeepMind · Formal Conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/pull/9386"
+        }
+      ],
+      "facts": [
+        {
+          "text": "OpenAI פרסמה שישה כתבי יד והוכחה בשפת Lean לקיומה של דוגמה שסותרת את ההשערה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "בודקים עצמאיים דיווחו שההוכחה עברה בדיקה בשלושה בודקי הוכחות ממוחשבים.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "ב־7 בדצמבר סימן פרויקט Formal Conjectures של גוגל דיפמיינד את ההשערה כמופרכת וקישר להוכחה.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-biodiversity-plan-public-consultation-2026",
+      "topic": "environment",
+      "region": "local",
+      "kicker": "שמירת טבע · שיתוף הציבור",
+      "eventDate": "2026-12-06",
+      "title": "טיוטת התוכנית לשמירה על המגוון הביולוגי נפתחה להערות הציבור",
+      "type": "report",
+      "sources": [
+        {
+          "name": "המשרד להגנת הסביבה · הגשת הערות",
+          "url": "https://www.gov.il/he/pages/preserving-biodiversity"
+        },
+        {
+          "name": "המשרד להגנת הסביבה · הודעה",
+          "url": "https://www.gov.il/he/pages/preserving_biodiversity"
+        }
+      ],
+      "facts": [
+        {
+          "text": "המשרד להגנת הסביבה פרסם ב־6 בדצמבר טיוטה ובה 20 יעדים וכ־80 פעולות מוצעות לשמירת הטבע בישראל עד 2030.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "אפשר להגיש הערות לטיוטה עד 31 בינואר 2027.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-announces-more-missiles-to-ukraine-december-2026",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "בריטניה ואוקראינה",
+      "eventDate": "2026-12-07",
+      "title": "בריטניה הודיעה שתספק לאוקראינה טילים נוספים",
+      "type": "report",
+      "sources": [
+        {
+          "name": "ממשלת בריטניה",
+          "url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ראש ממשלת בריטניה אנדי ברנהאם הודיע על האספקה ב־7 בדצמבר, בביקורו של נשיא אוקראינה וולודימיר זלנסקי בלונדון.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "לפי ממשלת בריטניה, המשלוחים הנוספים יחלו בינואר 2027.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcasting-law-repeal-committee",
+      "topic": "politics",
+      "region": "local",
+      "kicker": "חקיקה · תקשורת",
+      "eventDate": "2026-12-07",
+      "title": "הצעת הביטול של חוק השידורים הונחה להצבעה סופית בכנסת",
+      "type": "report",
+      "sources": [
+        {
+          "name": "הכנסת · הודעת הוועדה",
+          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press02122026p.aspx"
+        },
+        {
+          "name": "תיעוד מליאת הכנסת",
+          "url": "https://www.polyfact.com/videos/il-knesset-96515-vod"
+        },
+        {
+          "name": "פומבי · מעקב חקיקה",
+          "url": "https://public.org.il/bills/2245767"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הוועדה המיוחדת אישרה ב־2 בדצמבר לקדם את ההצעה לבטל את רפורמת השידורים שאושרה בכנסת הקודמת.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "ב־7 בדצמבר הונחה ההצעה על שולחן הכנסת לקריאה שנייה ושלישית.",
+          "sources": [
+            2,
+            3
+          ]
         }
       ]
     },
@@ -258,35 +487,6 @@
         },
         {
           "text": "אלרון הושבע באותו יום והחל כהונה של שבע שנים כמבקר המדינה וכנציב תלונות הציבור.",
-          "sources": [
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "broadcasting-law-repeal-committee",
-      "type": "report",
-      "topic": "politics",
-      "region": "local",
-      "kicker": "חקיקה · תקשורת",
-      "eventDate": "2026-12-02",
-      "title": "ההצעה לבטל את חוק השידורים עברה בוועדה לקראת ההצבעות במליאה",
-      "sources": [
-        {
-          "name": "כלכליסט",
-          "url": "https://www.calcalist.co.il/local_news/article/bke0httjqg"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־2 בדצמבר אישרה הוועדה המיוחדת בראשות מירב בן ארי להעביר לקריאה שנייה ושלישית את הצעתו של איתן גינזבורג לבטל את רפורמת השידורים שנחקקה בכנסת הקודמת.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "כל ששת חברי הוועדה שהצביעו תמכו בהצעה. הקריאה השנייה והקריאה השלישית הן הצבעות נפרדות במליאת הכנסת.",
           "sources": [
             1
           ]
