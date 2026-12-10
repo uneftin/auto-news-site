@@ -1,83 +1,247 @@
 {
   "mode": "live",
-  "revision": 5,
-  "updatedAt": "2026-12-08T09:00:42.934Z",
+  "revision": 6,
+  "updatedAt": "2026-12-10T21:50:10+02:00",
   "stories": [
     {
       "id": "eisenkot-coalition-beyachad-negotiations",
+      "type": "report",
       "topic": "politics",
       "region": "local",
       "kicker": "הרכבת הממשלה",
-      "eventDate": "2026-12-07",
-      "title": "הכנסת נדרשת להצביע על ממשלת איזנקוט עד 14 בדצמבר",
-      "type": "report",
+      "eventDate": "2026-12-10",
+      "title": "איזנקוט הציג את ממשלתו בכנסת לקראת הצבעת האמון",
       "sources": [
         {
-          "name": "בית הנשיא",
-          "url": "https://www.president.gov.il/%D7%97%D7%B4%D7%9B-%D7%92%D7%93%D7%99-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%94%D7%95%D7%93%D7%99%D7%A2-%D7%9C%D7%A0%D7%A9%D7%99%D7%90-%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94-%D7%9B%D7%99-%D7%A2/"
-        },
-        {
-          "name": "ערוץ הכנסת",
-          "url": "https://www.youtube.com/watch?v=MXw1t5swmL4"
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/politics/383965467"
         },
         {
           "name": "AP",
-          "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b"
+        },
+        {
+          "name": "AP · ההסכם עם יהדות התורה",
+          "url": "https://apnews.com/article/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote-95d79d4a017afabc4f8df77222de9482"
         }
       ],
       "facts": [
         {
-          "text": "ב־6 בדצמבר הודיע גדי איזנקוט לנשיא יצחק הרצוג כי עלה בידו להרכיב ממשלה.",
+          "text": "מליאת הכנסת פתחה ב־10 בדצמבר את הישיבה לכינון הממשלה ה־38, וגדי איזנקוט הציג בפניה את קווי היסוד של ממשלתו.",
           "sources": [
-            1
+            1,
+            2
           ]
         },
         {
-          "text": "למחרת מסר יו״ר הכנסת מתן כהנא את ההודעה למליאה, והבהיר שהישיבה לכינון הממשלה צריכה להתקיים עד יום שני, 14 בדצמבר.",
+          "text": "יום קודם לכן חתמה סיעת ישר על הסכם קואליציוני עם יהדות התורה.",
           "sources": [
-            2,
             3
+          ]
+        },
+        {
+          "text": "בנאומו במליאה אמר איזנקוט שיפעל להקים ועדת חקירה ממלכתית לאירועי 7 באוקטובר.",
+          "sources": [
+            2
           ]
         }
       ]
     },
     {
       "id": "judicial-selection-repeal-bills-december-2026",
+      "type": "report",
       "topic": "law-crime",
       "region": "local",
       "kicker": "חקיקה · בחירת שופטים",
-      "eventDate": "2026-12-07",
-      "title": "ההצעות לבטל את השינויים בבחירת שופטים הונחו להצבעה סופית",
-      "type": "report",
+      "eventDate": "2026-12-09",
+      "title": "הכנסת אישרה את ביטול השינויים בוועדה לבחירת שופטים",
       "sources": [
         {
-          "name": "חדשות 12",
-          "url": "https://www.mako.co.il/special-mako-news/liveblog-015b59f785f42a1026.htm"
+          "name": "זמן ישראל",
+          "url": "https://www.zman.co.il/live/748630/"
         },
         {
-          "name": "תיעוד מליאת הכנסת",
-          "url": "https://www.polyfact.com/videos/il-knesset-96515-vod"
+          "name": "פומבי · חוק־יסוד השפיטה",
+          "url": "https://public.org.il/bills/2245672"
         },
         {
-          "name": "כלכליסט",
-          "url": "https://www.calcalist.co.il/local_news/article/sj86ejhkqe"
+          "name": "פומבי · חוק בתי המשפט",
+          "url": "https://public.org.il/bills/2245641"
         }
       ],
       "facts": [
         {
-          "text": "ב־7 בדצמבר אישרה ועדה מיוחדת של הכנסת את שתי הצעות הביטול ברוב של תשעה מול שישה.",
+          "text": "ב־9 בדצמבר אישרה המליאה בקריאה שלישית את ביטול תיקון מס׳ 4 לחוק־יסוד השפיטה, ברוב של 65 תומכים מול 44 מתנגדים.",
           "sources": [
-            1
+            2
           ]
         },
         {
-          "text": "ההצעות מבקשות לבטל את השינויים בהרכב הוועדה לבחירת שופטים ובאופן קבלת ההחלטות בה.",
+          "text": "בנפרד אישרה המליאה את ביטול התיקון המשלים לחוק בתי המשפט, ברוב של 65 תומכים מול 46 מתנגדים.",
           "sources": [
             3
           ]
         },
         {
-          "text": "שתי ההצעות הונחו באותו יום על שולחן המליאה לקריאה שנייה ושלישית.",
+          "text": "החקיקה שאושרה מחזירה לוועדה את ההרכב הקודם, ובכלל זה את ייצוג לשכת עורכי הדין.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attorney-general-closes-inquiries-cohen-kariv-regev-december-2026",
+      "type": "report",
+      "topic": "law-crime",
+      "region": "local",
+      "kicker": "החלטות היועצת המשפטית לממשלה",
+      "eventDate": "2026-12-09",
+      "title": "היועצת המשפטית לממשלה הודיעה על סיום שלוש חקירות בעניינם של נבחרי ציבור",
+      "sources": [
+        {
+          "name": "חדשות 12",
+          "url": "https://www.mako.co.il/news-law/2026_q4/Article-0a0e9389a2c52a1032.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־9 בדצמבר הודיעה גלי בהרב־מיארה על גניזת תיקי החקירה של אלי כהן בפרשת הדרכונים הדיפלומטיים ושל גלעד קריב בפרשת מסירת מידע מדיון בוועדת החוץ והביטחון.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "היא הודיעה גם על סיום החקירה בעניינה של מירי רגב, שנפתחה בעקבות חשד לתעדוף רשויות מקומיות במשרד התחבורה לפי שיקולים פוליטיים.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "federal-reserve-december-2026-rate-hike",
+      "type": "report",
+      "topic": "economy",
+      "region": "world",
+      "kicker": "ארה״ב · ריבית",
+      "eventDate": "2026-12-09",
+      "title": "הבנק המרכזי בארה״ב העלה את הריבית ברבע נקודת אחוז",
+      "sources": [
+        {
+          "name": "הפדרל ריזרב · החלטת הריבית",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "name": "הפדרל ריזרב · מועד היישום",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־9 בדצמבר קבע הפדרל ריזרב כי טווח היעד לריבית יעלה ל־4% עד 4.25%.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "הטווח החדש נכנס לתוקף ב־10 בדצמבר.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-cma-meta-whatsapp-ai-agents-investigation-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "בריטניה · תחרות בשוק ה־AI",
+      "eventDate": "2026-12-09",
+      "title": "בריטניה פתחה בחקירה נגד מטא על גישת שירותי AI מתחרים לוואטסאפ",
+      "sources": [
+        {
+          "name": "רשות התחרות הבריטית",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0"
+        }
+      ],
+      "facts": [
+        {
+          "text": "רשות התחרות הבריטית הודיעה ב־9 בדצמבר שתבדוק אם מטא הפרה את דיני התחרות כשהגבילה את הגישה לשירותי בינה מלאכותית מתחרים דרך וואטסאפ.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "בתגובה מסרה מטא כי משתמשים יכולים לגשת לשירותי בינה מלאכותית דרך אתרים, חנויות אפליקציות וערוצים נוספים.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "openai-chatgpt-codex-inference-energy-water-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "בינה מלאכותית · חשמל ומים",
+      "eventDate": "2026-12-09",
+      "title": "OpenAI פרסמה אומדנים לצריכת החשמל והמים של ChatGPT ו־Codex",
+      "sources": [
+        {
+          "name": "OpenAI · דוח טכני",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        }
+      ],
+      "facts": [
+        {
+          "text": "בדוח שפרסמה ב־9 בדצמבר העריכה החברה כי במדגם מיולי 2026 צריכת החשמל לבקשה הייתה 0.33 ואט־שעה בחציון ו־2.9 ואט־שעה בממוצע.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "אומדן צריכת המים החציונית במרכז הנתונים היה 0.002 מ״ל לבקשה, ובאתרים בארה״ב אומדן הצריכה החציונית לייצור החשמל היה 0.91 מ״ל לבקשה.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navi-pillay-nobel-peace-prize-ceremony-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "פרס נובל לשלום",
+      "eventDate": "2026-12-10",
+      "title": "נאווי פילאי קיבלה את פרס נובל לשלום באוסלו",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204"
+        },
+        {
+          "name": "ועדת נובל הנורווגית",
+          "url": "https://www.nobelpeaceprize.org/laureates/2026"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הפרס הוענק לפילאי ב־10 בדצמבר בטקס בבית העירייה באוסלו.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "ועדת נובל בחרה בה על פעילותה לקידום השלום והמשפט הבין־לאומי. פילאי כיהנה בעבר כשופטת בבית הדין הפלילי הבין־לאומי.",
           "sources": [
             2
           ]
@@ -195,39 +359,6 @@
       ]
     },
     {
-      "id": "uk-announces-more-missiles-to-ukraine-december-2026",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "בריטניה ואוקראינה",
-      "eventDate": "2026-12-07",
-      "title": "בריטניה הודיעה שתספק לאוקראינה טילים נוספים",
-      "type": "report",
-      "sources": [
-        {
-          "name": "ממשלת בריטניה",
-          "url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ראש ממשלת בריטניה אנדי ברנהאם הודיע על האספקה ב־7 בדצמבר, בביקורו של נשיא אוקראינה וולודימיר זלנסקי בלונדון.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "לפי ממשלת בריטניה, המשלוחים הנוספים יחלו בינואר 2027.",
-          "sources": [
-            1
-          ]
-        }
-      ]
-    },
-    {
       "id": "broadcasting-law-repeal-committee",
       "topic": "politics",
       "region": "local",
@@ -266,234 +397,6 @@
       ]
     },
     {
-      "id": "gaza-hamas-military-chief-sabih-killed-december-2026",
-      "type": "report",
-      "topic": "security",
-      "region": "local",
-      "kicker": "רצועת עזה",
-      "eventDate": "2026-12-06",
-      "title": "ראש הזרוע הצבאית של חמאס נהרג בתקיפה ישראלית בעיר עזה",
-      "facts": [
-        {
-          "text": "צה״ל הודיע שנאפז סביח נהרג בתקיפה לפנות בוקר ב־6 בדצמבר.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "הזרוע הצבאית של חמאס אישרה את מותו, וחמאס מסר כי שלושה ממפקדיו נהרגו גם הם.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "לפי גורמים בבית החולים שיפא, שישה בני אדם נהרגו בסך הכול בתקיפה.",
-          "sources": [
-            1
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://new.streetinsider.com/Reuters/Israeli%2Bmilitary%2Bkills%2Bchief%2Bof%2BHamas%2Barmed%2Bwing%2Bin%2BGaza%2Bstrike/27441061.html"
-        }
-      ]
-    },
-    {
-      "id": "israel-cyber-directorate-post-quantum-preparation",
-      "type": "report",
-      "topic": "technology",
-      "region": "local",
-      "kicker": "אבטחת מידע · ישראל",
-      "eventDate": "2026-12-05",
-      "title": "מערך הסייבר קרא להאיץ את ההיערכות להצפנה עמידה למחשבים קוונטיים",
-      "facts": [
-        {
-          "text": "מערך הסייבר הלאומי הודיע שהוא מגבש תוכנית להאצת ההיערכות בתשתיות קריטיות, במשרדי ממשלה ובארגונים חיוניים.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "ב־5 בדצמבר דיווחו אנתרופיק ו־OpenAI שחוקריהן מצאו בנפרד חולשות בחלק משיטות ההצפנה הקיימות בעת בדיקת מודלים שטרם פורסמו.",
-          "sources": [
-            3
-          ]
-        },
-        {
-          "text": "לדברי החברות, הממצאים אינם נוגעים לתקני ההצפנה העמידה למחשבים קוונטיים של מכון התקנים האמריקאי.",
-          "sources": [
-            3
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "מערך הסייבר הלאומי",
-          "url": "https://www.gov.il/he/pages/quantum061226"
-        },
-        {
-          "name": "כלכליסט / CTech",
-          "url": "https://www.calcalistech.com/ctechnews/article/sjivkofe7g"
-        },
-        {
-          "name": "אנתרופיק ו־OpenAI",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        }
-      ]
-    },
-    {
-      "id": "coastal-plain-flooding-december-6-2026",
-      "type": "report",
-      "topic": "weather",
-      "region": "local",
-      "kicker": "גשמים והצפות",
-      "eventDate": "2026-12-06",
-      "title": "גשמים עזים גרמו להצפות במישור החוף",
-      "facts": [
-        {
-          "text": "ב־6 בדצמבר הוצפה דרך נמיר בתל אביב בעקבות הגשם.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "סמוך לחדרה חילצו צוותי כיבוי שני אנשים מרכב שנלכד בהצפה.",
-          "sources": [
-            1,
-            2
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "i24NEWS",
-          "url": "https://www.i24news.co.il/news/weather/israel-stormy-weather"
-        },
-        {
-          "name": "היום",
-          "url": "https://www.israelhayom.co.il/weather/article/22004597"
-        }
-      ]
-    },
-    {
-      "id": "nist-post-quantum-transition-december-2026",
-      "type": "report",
-      "topic": "technology",
-      "region": "world",
-      "kicker": "קלוד והצפנה",
-      "eventDate": "2026-12-03",
-      "title": "מודלים של קלוד סייעו לאנתרופיק למצוא חולשה תאורטית בשיטות הצפנה",
-      "sources": [
-        {
-          "name": "CBS News / AP",
-          "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
-        },
-        {
-          "name": "קבוצת הבדיקה לקריפטוגרפיה (CIRG)",
-          "url": "https://cirg.org/statements/1/"
-        },
-        {
-          "name": "מכון התקנים האמריקאי (NIST)",
-          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־30 בנובמבר פרסמה אנתרופיק ארבעה מאמרים על הצפנה ודיווחה שאת הממצאים השיגה בעזרת גרסאות של קלוד שטרם נפתחו לציבור.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "קבוצת חוקרי הצפנה שבדקה את התוצאות קבעה שכוח המחשוב הדרוש גדול בהרבה מהזמין כיום, ולכן הממצא רחוק מלאפשר פענוח מעשי של מידע המוגן בתקנים שנבדקו.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "ב־3 בדצמבר קרא מכון התקנים האמריקאי להאיץ את המעבר להצפנה עמידה למחשבים קוונטיים, תחילה במערכות חיוניות ובמערכות בסיכון גבוה.",
-          "sources": [
-            3
-          ]
-        }
-      ]
-    },
-    {
-      "id": "anthropic-next-model-pretraining-delay",
-      "type": "report",
-      "topic": "technology",
-      "region": "world",
-      "kicker": "אנתרופיק · פיתוח קלוד",
-      "eventDate": "2026-11-30",
-      "title": "אנתרופיק דחתה את תחילת האימון של המודל הבא בשישה שבועות לפחות",
-      "sources": [
-        {
-          "name": "דריו אמודיי, מנכ״ל אנתרופיק",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־30 בנובמבר הודיע המנכ״ל דריו אמודיי ששלב האימון הראשוני, שתוכנן לנובמבר, נדחה לינואר כדי לחזק את ההגנה על המודל ולשפר את יכולתו לפעול לפי ההנחיות שניתנו לו.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "לדברי אמודיי, החברה מעבירה יותר ממאה עובדים טכניים נוספים מצוותי פיתוח המודלים לעבודה על בטיחות, אבטחה וניטור.",
-          "sources": [
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "knesset-elects-yosef-elron-comptroller",
-      "type": "report",
-      "topic": "politics",
-      "region": "local",
-      "kicker": "הכנסת · ביקורת המדינה",
-      "eventDate": "2026-12-02",
-      "title": "הכנסת בחרה ביוסף אלרון למבקר המדינה",
-      "sources": [
-        {
-          "name": "משרד מבקר המדינה",
-          "url": "https://www.mevaker.gov.il/newsroom/2026-12-02"
-        },
-        {
-          "name": "ישראל היום",
-          "url": "https://www.israelhayom.co.il/news/law/article/21979570"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־2 בדצמבר הצביעו 106 חברי כנסת בעד מינויו של שופט בית המשפט העליון בדימוס יוסף אלרון. שישה התנגדו.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "אלרון הושבע באותו יום והחל כהונה של שבע שנים כמבקר המדינה וכנציב תלונות הציבור.",
-          "sources": [
-            1
-          ]
-        }
-      ]
-    },
-    {
       "id": "israel-electricity-tariff-january-2027",
       "type": "report",
       "topic": "consumer",
@@ -517,49 +420,6 @@
           "sources": [
             1,
             2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "riemann-holtz-december-preprint",
-      "type": "report",
-      "topic": "technology",
-      "region": "world",
-      "kicker": "בינה מלאכותית ומתמטיקה",
-      "eventDate": "2026-12-02",
-      "title": "מאמר חדש מציג חלק מהדרך להוכחת השערת רימן שנכתבה בעזרת קלוד",
-      "sources": [
-        {
-          "name": "אולגה הולץ ב־arXiv",
-          "url": "https://arxiv.org/abs/2612.03144"
-        },
-        {
-          "name": "המתמטיקאי לוונט אלפגה",
-          "url": "https://alpo.ge/remark.pdf"
-        },
-        {
-          "name": "קהילות Lean ו־Mathlib",
-          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־2 בדצמבר פרסמה המתמטיקאית אולגה הולץ מאמר בן שישה עמודים על ההוכחה. היא מציינת שאחת ההערכות המתמטיות הנחוצות להשלמת הטיעון נשארת מחוץ למאמר.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "המתמטיקאי לוונט אלפגה מתאר כיצד פיתח את ההוכחה בעזרת מודל הבינה המלאכותית קלוד.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "אלפגה פרסם את ההוכחה ב־20 בנובמבר. למחרת הודיעו צוותי Lean ו־Mathlib שבדקו במחשב גם את נוסח ההשערה וגם את ההוכחה ואישרו את שניהם.",
-          "sources": [
-            3
           ]
         }
       ]
