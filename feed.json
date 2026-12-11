@@ -1,48 +1,215 @@
 {
   "mode": "live",
-  "revision": 6,
-  "updatedAt": "2026-12-10T21:50:10+02:00",
+  "revision": 7,
+  "updatedAt": "2026-12-11T12:19:32+02:00",
   "stories": [
     {
       "id": "eisenkot-coalition-beyachad-negotiations",
       "type": "report",
       "topic": "politics",
       "region": "local",
-      "kicker": "הרכבת הממשלה",
+      "kicker": "חילופי שלטון",
       "eventDate": "2026-12-10",
-      "title": "איזנקוט הציג את ממשלתו בכנסת לקראת הצבעת האמון",
+      "title": "גדי איזנקוט הושבע לראש הממשלה לאחר שהכנסת הביעה אמון בממשלתו",
       "sources": [
         {
-          "name": "וואלה",
-          "url": "https://www.walla.co.il/news/politics/383965467"
-        },
-        {
           "name": "AP",
-          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b"
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa"
         },
         {
-          "name": "AP · ההסכם עם יהדות התורה",
-          "url": "https://apnews.com/article/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote-95d79d4a017afabc4f8df77222de9482"
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/h1ndwudxxg"
         }
       ],
       "facts": [
         {
-          "text": "מליאת הכנסת פתחה ב־10 בדצמבר את הישיבה לכינון הממשלה ה־38, וגדי איזנקוט הציג בפניה את קווי היסוד של ממשלתו.",
+          "text": "ב־10 בדצמבר אישרה הכנסת את הקמת הממשלה ה־38 ברוב של 58 תומכים מול 50 מתנגדים.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "גדי איזנקוט והשרים הצהירו אמונים, וכהונתו של בנימין נתניהו כראש הממשלה הסתיימה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "שמונת חברי הכנסת של רע״ם הצביעו בעד הממשלה מחוץ לקואליציה.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-lebanon-resume-us-mediated-military-talks-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "local",
+      "kicker": "ישראל ולבנון",
+      "eventDate": "2026-12-10",
+      "title": "ישראל ולבנון חידשו את השיחות בתיווך אמריקאי",
+      "sources": [
+        {
+          "name": "אנאדולו",
+          "url": "https://u.aa.com.tr/en/world/lebanon-israel-conclude-new-round-of-us-mediated-military-talks/4155036"
+        },
+        {
+          "name": "Report · על פי אל־מרכזייה",
+          "url": "https://report.az/en/amp/other-countries/us-lebanese-and-israeli-military-officials-hold-video-talks"
+        }
+      ],
+      "facts": [
+        {
+          "text": "משלחות צבאיות מישראל ומלבנון קיימו ב־10 בדצמבר שיחת וידאו בתיווך ארצות הברית, בסבב הראשון בדרג הצבאי מאז אוקטובר.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "גורם צבאי לבנוני מסר לאנאדולו כי עלו בשיחה הדרישה לנסיגה ישראלית מדרום לבנון והסדרים לחזרת תושבים.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaza-december-2026-storm-shelter-damage-assessment",
+      "type": "report",
+      "topic": "weather",
+      "region": "local",
+      "kicker": "רצועת עזה · הצפות",
+      "eventDate": "2026-12-10",
+      "title": "גשמים הציפו מחנות עקורים ברצועת עזה",
+      "sources": [
+        {
+          "name": "AP · תיעוד מחאן יונס",
+          "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b"
+        },
+        {
+          "name": "יוניסף",
+          "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response"
+        },
+        {
+          "name": "SANA · נתוני ועדת החירום",
+          "url": "https://sana.sy/en/middle-east/2367070/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־10 בדצמבר תיעדה סוכנות AP הצפה במחנה עקורים בחאן יונס.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי ועדת החירום לחורף בעזה, הסערה פגעה בכ־50 אלף משפחות באתרים שנבדקו עד 10 בדצמבר. הספירה אינה כוללת את העיר עזה ואת חאן יונס, שבהן חסרו נתונים.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-work-income-tax-recommendations-public-comment-2026",
+      "type": "report",
+      "topic": "economy",
+      "region": "local",
+      "kicker": "מס הכנסה ודמי בריאות",
+      "eventDate": "2026-12-10",
+      "title": "משרד האוצר פתח להערות הציבור את ההמלצות לשינוי מיסוי העבודה",
+      "sources": [
+        {
+          "name": "משרד האוצר · הגשת הערות",
+          "url": "https://www.gov.il/he/pages/kol-kore-income-taxation"
+        },
+        {
+          "name": "רשות המסים · עיקרי ההמלצות",
+          "url": "https://www.gov.il/he/pages/sa081226-2"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־10 בדצמבר פרסמו משרד האוצר ורשות המסים קול קורא לקבלת הערות על דוח הוועדה לבחינת מיסוי הכנסה מעבודה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "הוועדה ממליצה לקבוע תשלום מזערי של מס הכנסה החל מהמדרגה השנייה, גם כשיש זכאות להטבות מס, ולהעלות את דמי הבריאות למי שאינם עובדים.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "אפשר לשלוח הערות עד 23 בדצמבר לכתובת Vaadatmisuy@taxes.gov.il.",
           "sources": [
             1,
             2
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "instinct-whatsapp-access-restrictions-israel-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "local",
+      "kicker": "בינה מלאכותית · וואטסאפ",
+      "eventDate": "2026-12-11",
+      "title": "הגישה ל־Instinct דרך וואטסאפ בישראל צפויה להיפסק ב־14 בדצמבר",
+      "sources": [
         {
-          "text": "יום קודם לכן חתמה סיעת ישר על הסכם קואליציוני עם יהדות התורה.",
+          "name": "חדשות 12",
+          "url": "https://www.mako.co.il/news-money/2026_q4/Article-36c877c525462a1026.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי חדשות 12, הגבלות חדשות של מטא על עוזרי בינה מלאכותית יפסיקו ביום שני את הגישה של משתמשים בישראל לסוכן Instinct דרך וואטסאפ.",
           "sources": [
-            3
+            1
           ]
         },
         {
-          "text": "בנאומו במליאה אמר איזנקוט שיפעל להקים ועדת חקירה ממלכתית לאירועי 7 באוקטובר.",
+          "text": "השירות ימשיך להיות זמין בישראל דרך ערוצים נוספים, ובהם טלגרם וסיגנל.",
           "sources": [
-            2
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "san-francisco-housing-catalyst-fund-openai-anthropic-december-2026",
+      "type": "report",
+      "topic": "housing",
+      "region": "world",
+      "kicker": "סן פרנסיסקו · בנייה למגורים",
+      "eventDate": "2026-12-10",
+      "title": "OpenAI ואנתרופיק התחייבו ל־100 מיליון דולר כל אחת לקרן דיור בסן פרנסיסקו",
+      "sources": [
+        {
+          "name": "Housing Accelerator Fund",
+          "url": "https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/"
+        },
+        {
+          "name": "The San Francisco Standard",
+          "url": "https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הקרן הוכרזה ב־10 בדצמבר בהיקף של 240 מיליון דולר, במטרה לספק מימון בעלות נמוכה למיזמי בנייה למגורים שאושרו אך התעכבו.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "הקרן הודיעה שהמימון הראשון, בסך 30 מיליון דולר, ייועד למיזם של 100 יחידות דיור לבני הגיל השלישי.",
+          "sources": [
+            1
           ]
         }
       ]
@@ -242,39 +409,6 @@
         },
         {
           "text": "ועדת נובל בחרה בה על פעילותה לקידום השלום והמשפט הבין־לאומי. פילאי כיהנה בעבר כשופטת בבית הדין הפלילי הבין־לאומי.",
-          "sources": [
-            2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "finance-committee-health-and-farm-compensation-december-2026",
-      "topic": "economy",
-      "region": "local",
-      "kicker": "תקציב המדינה",
-      "eventDate": "2026-12-07",
-      "title": "ועדת הכספים אישרה תקציב לפיצוי חקלאים והתחייבויות למיזמי בריאות",
-      "type": "report",
-      "sources": [
-        {
-          "name": "ערוץ הכלכלה",
-          "url": "https://tv10.co.il/news/israel/128288/"
-        },
-        {
-          "name": "ערוץ 14",
-          "url": "https://www.c14.co.il/article/1830170"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ועדת הכספים הזמנית אישרה ב־7 בדצמבר 45 מיליון שקל למסלול פיצוי לחקלאים שנפגעו במבצע ״שאגת הארי״ ולא נכללו במתווה מס רכוש.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "הוועדה אישרה גם הרשאה להתחייב בסך 340 מיליון שקל למיזמי פיתוח ומיגון במערכת הבריאות, ובהם תכנון בית החולים פרס בנגב.",
           "sources": [
             2
           ]
