@@ -1,8 +1,363 @@
 {
   "mode": "live",
-  "revision": 8,
-  "updatedAt": "2026-12-12T18:30:56+02:00",
+  "revision": 9,
+  "updatedAt": "2026-12-14T13:39:36+02:00",
   "stories": [
+    {
+      "id": "israel-october-7-state-commission-of-inquiry-december-2026",
+      "type": "report",
+      "topic": "law-crime",
+      "region": "local",
+      "kicker": "ועדת חקירה",
+      "eventDate": "2026-12-14",
+      "title": "הממשלה אישרה הקמת ועדת חקירה ממלכתית ל־7 באוקטובר",
+      "sources": [
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/sjp2fxteml"
+        },
+        {
+          "name": "ערוץ 7",
+          "url": "https://www.inn.co.il/news/713117"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הממשלה אישרה פה אחד את הקמת הוועדה ב־14 בדצמבר.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "הוועדה תחקור את הנסיבות שהובילו למתקפה ואת המלחמה שבאה אחריה, מסיום מבצע צוק איתן באוגוסט 2014 ועד השבת החלל החטוף האחרון בינואר 2026.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "נשיא בית המשפט העליון יצחק עמית ימנה את חמשת חברי הוועדה.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instinct-whatsapp-access-restrictions-israel-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "local",
+      "kicker": "תחרות דיגיטלית",
+      "eventDate": "2026-12-13",
+      "title": "רשות התחרות ביקשה לעצור את חסימת Instinct בוואטסאפ בישראל",
+      "sources": [
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/sk11z1uhexe"
+        },
+        {
+          "name": "Techwire",
+          "url": "https://www.techwire.co.il/article/meta-whatsapp-instinct-block-competition-authority-injunction"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ב־13 בדצמבר הגישה רשות התחרות לבית הדין לתחרות בקשה לצו זמני נגד החסימה.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "מטא תכננה להגביל מ־14 בדצמבר את הגישה של עוזרי בינה מלאכותית חיצוניים, ובהם Instinct, לממשק העסקי של וואטסאפ בישראל.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "לפי דיווח Techwire מ־14 בדצמבר, טרם דווח על החלטה בבקשה.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-dublin-embassy-madrid-ambassador-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "local",
+      "kicker": "יחסי חוץ",
+      "eventDate": "2026-12-13",
+      "title": "ישראל הודיעה על כוונתה לפתוח מחדש את השגרירות בדבלין",
+      "sources": [
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/he/news/news/diplomacy/israel-returns-ambassadors-spain-ireland"
+        },
+        {
+          "name": "The Irish Times",
+          "url": "https://www.irishtimes.com/politics/2026/12/13/israels-new-foreign-minister-announces-that-he-will-reopen-embassy-in-dublin/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "שר החוץ יאיר לפיד הודיע ב־13 בדצמבר על הכוונה לפתוח מחדש את השגרירות בדבלין ולהחזיר את שגריר ישראל למדריד.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "השגרירות בדבלין נסגרה בדצמבר 2024.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "ראש ממשלת אירלנד מיהאל מרטין ושרת החוץ הלן מקנטי בירכו על ההודעה.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-gansu-huining-earthquake-december-2026",
+      "type": "report",
+      "topic": "emergencies",
+      "region": "world",
+      "kicker": "רעידת אדמה",
+      "eventDate": "2026-12-14",
+      "title": "לפחות 62 נהרגו ברעידת אדמה בצפון־מערב סין",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f"
+        },
+        {
+          "name": "Shanghai Daily",
+          "url": "https://www.citynewsservice.cn/articles/shanghaidaily/news/gansu-quake-death-toll-rises-to-62-as-firefighters-rescue-99-3k0e5yzn"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הרעידה פגעה לפנות בוקר ב־14 בדצמבר במחוז חוינינג שבגאנסו.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "לפי הרשויות המקומיות נהרגו 60 בני אדם בגאנסו ושניים בנינגשיה השכנה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "צוותי החילוץ חיפשו לכודים בכפרים שנפגעו בתנאי שלג וקור.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serbia-baric-factory-explosions-december-2026",
+      "type": "report",
+      "topic": "emergencies",
+      "region": "world",
+      "kicker": "אסון בסרביה",
+      "eventDate": "2026-12-14",
+      "title": "מניין ההרוגים בפיצוצים במפעל ליד בלגרד עלה ל־14 לפחות",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/serbia-blast-explosives-plant-investigation-e863fdfe3fa9574e386c323a07be8461"
+        },
+        {
+          "name": "RTV · Tanjug / RTS",
+          "url": "https://www.rtv.rs/sr_lat/drustvo/drugi-dan-zalosti-zbog-nesrece-u-baricu-danas-sednica-republickog-staba-za-vanredne-situacije_1766225.html"
+        }
+      ],
+      "facts": [
+        {
+          "text": "סדרת הפיצוצים אירעה ב־12 בדצמבר במפעל בבאריץ׳ ליד בלגרד, וכל כ־6,000 תושבי היישוב פונו.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי משרד הבריאות הסרבי, 1,727 פצועים נבדקו במוסדות רפואיים.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "ב־14 בדצמבר פיצוצים קטנים באתר מנעו באותו שלב מצוותי החירום והחקירה להגיע אליו.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g20-miami-leaders-summit-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "פסגת G20",
+      "eventDate": "2026-12-14",
+      "title": "פסגת ה־G20 במיאמי צפויה לעסוק בבינה מלאכותית ובסחר",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
+        },
+        {
+          "name": "לשכת ראש ממשלת קנדה",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/08/prime-minister-carney-attend-g20-leaders-summit-miami-strengthen"
+        },
+        {
+          "name": "מועצת האיחוד האירופי",
+          "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "פסגת מנהיגי ה־G20 נקבעה ל־14 ול־15 בדצמבר באזור מיאמי שבפלורידה.",
+          "sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "לפי AP, הדיונים צפויים לעסוק בכללים לשימוש בבינה מלאכותית, בסחר ובמלחמה באוקראינה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לשכת ראש ממשלת קנדה הודיעה כי מרק קרני ישתתף בדיוני הפסגה על צמיחה כלכלית, אנרגיה ובינה מלאכותית.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-trump-florida-meeting-planned-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "local",
+      "kicker": "ישראל וארה״ב",
+      "eventDate": "2026-12-13",
+      "title": "לפי דיווחים, טראמפ מתכנן לארח את איזנקוט בפלורידה",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/trump-eisenkot-israel-us-iran-meeting-1ec8198aa0dc06170c57b356ff1a8742"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי גורמים אמריקאיים ואזוריים ששוחחו עם AP, הפגישה מתוכננת לשבוע שמתחיל ב־20 בדצמבר במאר־א־לאגו שבפלורידה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי Axios, זו תהיה פגישתם הראשונה מאז נכנס איזנקוט לתפקיד ראש הממשלה.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-senate-december-2026-stopgap-funding",
+      "type": "report",
+      "topic": "economy",
+      "region": "world",
+      "kicker": "מימון הממשל בארה״ב",
+      "eventDate": "2026-12-12",
+      "title": "טראמפ חתם על החוק שמאריך את המימון לרוב הממשל עד מרץ",
+      "sources": [
+        {
+          "name": "הבית הלבן",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+        },
+        {
+          "name": "הסנאט האמריקאי",
+          "url": "https://www.dailypress.senate.gov/friday-december-11-2026/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הנשיא חתם על החוק ב־12 בדצמבר. החוק מאריך את המימון לרוב הגופים הפדרליים עד 19 במרץ 2027.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "הסנאט אישר את החוק ב־11 בדצמבר ברוב של 82 מול 14.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "החוק קובע מימון לשנת התקציב כולה לרשות המחוקקת, לבנייה צבאית ולענייני יוצאי צבא.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "המלחמה באוקראינה",
+      "eventDate": "2026-12-11",
+      "title": "רוסיה ואוקראינה הודיעו על תמיכה בהפוגות ועל חילופי שבויים",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי ההודעות לאחר שיחות טראמפ עם ולדימיר פוטין ועם וולודימיר זלנסקי, שתי הפוגות מתוכננות ל־31 בדצמבר עד 2 בינואר ול־6 עד 8 בינואר.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "זלנסקי אישר את המתווה לחילופי 1,702 שבויים מכל צד, ויועץ הקרמלין יורי אושקוב אמר שהחילופים מתוכננים ל־15 ול־16 בדצמבר.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "זלנסקי אמר שגם הפוגה בין 24 ל־26 בדצמבר עדיין עומדת לדיון.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
     {
       "id": "eisenkot-coalition-beyachad-negotiations",
       "type": "report",
@@ -86,50 +441,6 @@
       ]
     },
     {
-      "id": "serbia-baric-factory-explosions-december-2026",
-      "type": "report",
-      "topic": "emergencies",
-      "region": "world",
-      "kicker": "סרביה · פינוי תושבים",
-      "eventDate": "2026-12-12",
-      "title": "לפחות 11 בני אדם נהרגו בפיצוצים במפעל ליד בלגרד",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
-        },
-        {
-          "name": "Tanjug · עדכון ראש הממשלה",
-          "url": "https://www.tanjug.rs/srbija/hronika/305705/macut-do-sada-1772-osobe-zatrazile-lekarsku-pomoc-11-preminulih/vest"
-        },
-        {
-          "name": "N1 סרביה",
-          "url": "https://n1info.rs/vesti/macut-nakon-eksplozija-u-baricu-1772-osobe-zatrazile-medicinsku-pomoc-proglasena-trodnevna-zalost/"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־12 בדצמבר אירעה סדרת פיצוצים במפעל ביישוב באריץ׳ ליד בלגרד, והרשויות הורו לפנות את תושבי היישוב.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "ראש ממשלת המעבר בסרביה מסר כי 11 בני אדם נהרגו וכי 1,772 פנו לקבלת טיפול רפואי.",
-          "sources": [
-            2,
-            3
-          ]
-        },
-        {
-          "text": "ממשלת סרביה הכריזה על שלושה ימי אבל החל מ־13 בדצמבר.",
-          "sources": [
-            3
-          ]
-        }
-      ]
-    },
-    {
       "id": "belgium-de-wever-resignation-december-2026",
       "type": "report",
       "topic": "politics",
@@ -159,89 +470,6 @@
           "text": "המלך פיליפ קיבל את ההתפטרות וביקש מהממשלה להמשיך לנהל את העניינים השוטפים כממשלת מעבר.",
           "sources": [
             1,
-            2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
-      "type": "report",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "אוקראינה ורוסיה · מגעים בתיווך ארה״ב",
-      "eventDate": "2026-12-11",
-      "title": "טראמפ הודיע על הסכמה עם פוטין להפוגות בלחימה ולחילופי שבויים",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d"
-        },
-        {
-          "name": "לשכת נשיא אוקראינה",
-          "url": "https://www.president.gov.ua/en/news/vazhlivo-sho-ye-domovlenist-pro-pripinennya-vognyu-na-rizdvy-107785"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://uk.marketscreener.com/news/trump-says-russia-s-putin-has-agreed-to-a-holiday-ceasefire-ce7850d9d98df521"
-        }
-      ],
-      "facts": [
-        {
-          "text": "אחרי שיחה עם ולדימיר פוטין ב־11 בדצמבר, דונלד טראמפ אמר שנשיא רוסיה הסכים להפוגות מ־31 בדצמבר עד 2 בינואר ומ־6 עד 8 בינואר.",
-          "sources": [
-            1,
-            3
-          ]
-        },
-        {
-          "text": "וולודימיר זלנסקי אמר שאוקראינה ערוכה לתשעה ימי הפוגה במועדים שונים, ובהם 24–26 בדצמבר, ושמועדי ראש השנה האזרחית עדיין נידונים.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "לפי טראמפ, המתווה לחילופי השבויים כולל 1,702 שבויים מכל צד.",
-          "sources": [
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "us-senate-december-2026-stopgap-funding",
-      "type": "report",
-      "topic": "politics",
-      "region": "world",
-      "kicker": "ארה״ב · תקציב פדרלי",
-      "eventDate": "2026-12-11",
-      "title": "הסנאט האמריקאי אישר הצעת מימון זמנית לממשל",
-      "sources": [
-        {
-          "name": "הסנאט האמריקאי · תיעוד הדיון",
-          "url": "https://www.dailypress.senate.gov/friday-december-11-2026/"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://theprint.in/world/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump/3124478/"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־11 בדצמבר אישר הסנאט את ההצעה שכבר עברה בבית הנבחרים, ברוב של 82 תומכים מול 14 מתנגדים.",
-          "sources": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "text": "ההצעה הועברה לנשיא לחתימה והיא כוללת מימון לרוב סוכנויות הממשל עד 19 במרץ 2027.",
-          "sources": [
             2
           ]
         }
@@ -353,35 +581,6 @@
           "sources": [
             1,
             2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "instinct-whatsapp-access-restrictions-israel-december-2026",
-      "type": "report",
-      "topic": "technology",
-      "region": "local",
-      "kicker": "בינה מלאכותית · וואטסאפ",
-      "eventDate": "2026-12-11",
-      "title": "הגישה ל־Instinct דרך וואטסאפ בישראל צפויה להיפסק ב־14 בדצמבר",
-      "sources": [
-        {
-          "name": "חדשות 12",
-          "url": "https://www.mako.co.il/news-money/2026_q4/Article-36c877c525462a1026.htm"
-        }
-      ],
-      "facts": [
-        {
-          "text": "לפי חדשות 12, הגבלות חדשות של מטא על עוזרי בינה מלאכותית יפסיקו ביום שני את הגישה של משתמשים בישראל לסוכן Instinct דרך וואטסאפ.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "השירות ימשיך להיות זמין בישראל דרך ערוצים נוספים, ובהם טלגרם וסיגנל.",
-          "sources": [
-            1
           ]
         }
       ]
