@@ -1,44 +1,450 @@
 {
   "mode": "live",
-  "revision": 9,
-  "updatedAt": "2026-12-14T13:39:36+02:00",
+  "revision": 10,
+  "updatedAt": "2026-12-15T12:59:59+02:00",
   "stories": [
     {
-      "id": "israel-october-7-state-commission-of-inquiry-december-2026",
+      "id": "israel-attorney-general-law-repeal-december-2026",
       "type": "report",
       "topic": "law-crime",
       "region": "local",
-      "kicker": "ועדת חקירה",
-      "eventDate": "2026-12-14",
-      "title": "הממשלה אישרה הקמת ועדת חקירה ממלכתית ל־7 באוקטובר",
+      "kicker": "חקיקה",
+      "eventDate": "2026-12-15",
+      "title": "הכנסת אישרה סופית את ביטול חוק היועץ המשפטי לממשלה",
       "sources": [
         {
-          "name": "כלכליסט",
-          "url": "https://www.calcalist.co.il/local_news/article/sjp2fxteml"
+          "name": "דבר",
+          "url": "https://www.davar1.co.il/712697/"
         },
         {
-          "name": "ערוץ 7",
-          "url": "https://www.inn.co.il/news/713117"
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/israel/383966047"
         }
       ],
       "facts": [
         {
-          "text": "הממשלה אישרה פה אחד את הקמת הוועדה ב־14 בדצמבר.",
+          "text": "מליאת הכנסת אישרה את הביטול בקריאה שנייה ושלישית ב־15 בדצמבר, ברוב של 59 מול 40.",
           "sources": [
             1,
             2
           ]
         },
         {
-          "text": "הוועדה תחקור את הנסיבות שהובילו למתקפה ואת המלחמה שבאה אחריה, מסיום מבצע צוק איתן באוגוסט 2014 ועד השבת החלל החטוף האחרון בינואר 2026.",
+          "text": "החוק שנחקק בכנסת הקודמת קבע שהממשלה תוכל לסטות מחוות דעת היועץ המשפטי, למעט בעניינים פליליים, ולהיעזר בעורך דין מטעמה במחלוקת על ייצוגה בבית המשפט.",
           "sources": [
             1
           ]
         },
         {
-          "text": "נשיא בית המשפט העליון יצחק עמית ימנה את חמשת חברי הוועדה.",
+          "text": "החוק בוטל לפני מועד כניסתו לתוקף, שנקבע ל־1 בינואר 2027.",
           "sources": [
             1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-railways-beer-sheva-modiin-service-december-2026",
+      "type": "report",
+      "topic": "transport",
+      "region": "local",
+      "kicker": "תחבורה ציבורית",
+      "eventDate": "2026-12-15",
+      "title": "רכבת ישראל הודיעה על תגבור השירות לבאר שבע ובין מודיעין לירושלים",
+      "sources": [
+        {
+          "name": "News1",
+          "url": "https://www.news1.co.il/Archive/001-D-527846-00.html"
+        },
+        {
+          "name": "Spot News",
+          "url": "https://spot-news.co.il/news/869207/israel-railways-frequency-increase-december/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "רכבת ישראל הודיעה שלוח הזמנים החדש ייכנס לתוקף במוצאי שבת, 26 בדצמבר.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "במרבית שעות השיא יעברו בתחנות באר שבע חמש רכבות בשעה לכל כיוון, ובשעות השיא יפעלו בין מודיעין לירושלים שתי רכבות בשעה לכל כיוון.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "הקו מראש העין צפון לחדרה מזרח יוארך עד חיפה חוף הכרמל, בתדירות של רכבת בשעה.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-october-7-state-commission-of-inquiry-december-2026",
+      "type": "report",
+      "topic": "law-crime",
+      "region": "local",
+      "kicker": "ועדת חקירה",
+      "eventDate": "2026-12-15",
+      "title": "הרצוג ועמית התייעצו על הרכב ועדת החקירה ל־7 באוקטובר",
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/politics/383966079"
+        },
+        {
+          "name": "זמן ישראל",
+          "url": "https://www.zman.co.il/live/750266/"
+        },
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/sjp2fxteml"
+        }
+      ],
+      "facts": [
+        {
+          "text": "נשיא המדינה יצחק הרצוג ונשיא בית המשפט העליון יצחק עמית נפגשו ב־15 בדצמבר כדי לדון בהרכב הוועדה.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "יום קודם לכן אישרה הממשלה פה אחד את הקמת הוועדה, ונשיא בית המשפט העליון ימנה את חמשת חבריה.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "המנדט כולל את הנסיבות שהובילו למתקפה ואת המלחמה שבאה אחריה, מסיום מבצע צוק איתן באוגוסט 2014 ועד השבת החלל החטוף האחרון בינואר 2026.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-eu-kallas-lapid-jerusalem-visit-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "local",
+      "kicker": "ישראל והאיחוד האירופי",
+      "eventDate": "2026-12-15",
+      "title": "יאיר לפיד נפגש בירושלים עם שרת החוץ של האיחוד האירופי",
+      "sources": [
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/he/news/news/diplomacy/lapid-meets-eu-foreign-policy-chief"
+        },
+        {
+          "name": "Anadolu",
+          "url": "https://mobil.aa.com.tr/en/middle-east/israeli-top-diplomat-receives-eu-s-kallas-in-jerusalem-rejects-apartheid-accusations/4159625"
+        }
+      ],
+      "facts": [
+        {
+          "text": "שר החוץ יאיר לפיד אירח את קאיה קאלאס בירושלים ב־15 בדצמבר.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "בדבריו לצד קאלאס התייחס לפיד לאלימות מתנחלים בגדה המערבית ולמצב האזרחים ברצועת עזה.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "המלחמה באוקראינה",
+      "eventDate": "2026-12-15",
+      "title": "משלחת רוסית הגיעה לבלארוס לקראת חילופי שבויים עם אוקראינה",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+        },
+        {
+          "name": "AP · הודעת רוסיה על ההפוגות",
+          "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+        },
+        {
+          "name": "AP · ההודעה הקודמת",
+          "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי סוכנות הידיעות הממלכתית של בלארוס, משלחת רוסית הגיעה ב־15 בדצמבר לקראת חילופים שתוכננו ל־15 ול־16 בדצמבר במעבר גבול באזור הומל.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי המתווה שעליו הודיע טראמפ, אמורים להשתחרר 1,702 שבויים מכל צד.",
+          "sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "משרד ההגנה הרוסי הודיע על שלוש הפוגות מתוכננות, ב־24 עד 26 בדצמבר, ב־31 בדצמבר עד 2 בינואר וב־6 עד 8 בינואר.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-cma-meta-whatsapp-ai-agents-investigation-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "תחרות דיגיטלית",
+      "eventDate": "2026-12-14",
+      "title": "בריטניה הורתה למטא לאפשר לעוזרי AI מתחרים לפעול בוואטסאפ",
+      "sources": [
+        {
+          "name": "רשות התחרות הבריטית",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "name": "רשות התחרות הבריטית · תיק החקירה",
+          "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+        }
+      ],
+      "facts": [
+        {
+          "text": "רשות התחרות הבריטית פרסמה ב־14 בדצמבר הוראת ביניים המחייבת את מטא לאפשר לעוזרי בינה מלאכותית מתחרים להעביר הודעות למשתמשי וואטסאפ בבריטניה.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "תנאי הגישה, כולל העמלות, צריכים להיות טובים לפחות כמו התנאים שניתנו לעסקים אחרים בממשק העסקי של וואטסאפ ב־8 בדצמבר.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "ההוראה חלה בזמן שהרשות ממשיכה לחקור אם מטא הפרה את דיני התחרות.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-consumer-agent-rollout-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "בינה מלאכותית",
+      "eventDate": "2026-12-14",
+      "title": "גוגל החלה להשיק סוכן אישי חדש באפליקציית Gemini",
+      "sources": [
+        {
+          "name": "Google · הודעת ההשקה",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-5085732"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הגישה החלה להיפתח ב־14 בדצמבר למשתמשים זכאים בארה״ב, בקנדה, באוסטרליה ובקוריאה הדרומית.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "גוגל מסרה שהסוכן יכול להכין טיוטות ב־Gmail, לסייע בניהול היומן ולהשוות מחירים.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "במקביל החלה גוגל להפיץ ב־Gemini Live בנייד יכולת להמשיך לעבוד על משימות גם לאחר שהשיחה מסתיימת.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g20-miami-leaders-summit-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "פסגת G20",
+      "eventDate": "2026-12-14",
+      "title": "בריטניה הציעה בפסגת ה־G20 לקדם הסכם בינלאומי לבטיחות בינה מלאכותית",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4"
+        }
+      ],
+      "facts": [
+        {
+          "text": "פסגת מנהיגי ה־G20 נפתחה ב־14 בדצמבר באזור מיאמי ונקבעה ליומיים.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "ראש ממשלת בריטניה אנדי ברנהם הציע לקדם כללי בטיחות בינלאומיים לבינה מלאכותית.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "ברנהם הציב יעד לגבש את ההסכם לקראת הפסגה שתארח בריטניה במנצ׳סטר ב־2027.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-vietnam-g20-trade-joint-statement-december-2026",
+      "type": "report",
+      "topic": "economy",
+      "region": "world",
+      "kicker": "סחר בינלאומי",
+      "eventDate": "2026-12-14",
+      "title": "ארה״ב ווייטנאם חתמו על הצהרה משותפת על הסכם סחר",
+      "sources": [
+        {
+          "name": "הבית הלבן",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193"
+        }
+      ],
+      "facts": [
+        {
+          "text": "דונלד טראמפ וטו לאם חתמו ב־14 בדצמבר בשולי פסגת ה־G20 על הצהרה שהודיעה על השלמת עיקר המשא ומתן.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי הבית הלבן, לאחר השלמת ההסכם וייטנאם תבטל מכסים על כמעט כל היבוא התעשייתי והחקלאי מארה״ב.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי הבית הלבן, העסקאות שעליהן הוכרז כוללות רכישת מטוסי בואינג 777 בידי חברת התעופה הווייטנאמית Sun PhuQuoc Airways.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu-russia-22nd-sanctions-package-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "סנקציות על רוסיה",
+      "eventDate": "2026-12-14",
+      "title": "שרי החוץ של האיחוד האירופי הגיעו להסכמה על חבילת סנקציות נוספת נגד רוסיה",
+      "sources": [
+        {
+          "name": "שירות החוץ של האיחוד האירופי",
+          "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://theprint.in/world/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/3126595/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "שרי החוץ הגיעו להסכמה מדינית ב־14 בדצמבר על חבילת הסנקציות ה־22.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי קאיה קאלאס, החבילה כוללת צעדים בתחומי האנרגיה, הבנקאות והקריפטו, וכן איסור מתן אשרות ללוחמים רוסים.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לפי Reuters, החבילה כוללת גם הגבלות על ייצוג רוסיה בידי ספורטאים באיחוד האירופי.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-gansu-huining-earthquake-december-2026",
+      "type": "report",
+      "topic": "emergencies",
+      "region": "world",
+      "kicker": "רעידת אדמה",
+      "eventDate": "2026-12-15",
+      "title": "יותר מ־7,000 בני אדם נאלצו לעזוב את בתיהם בעקבות רעידת האדמה בסין",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45"
+        },
+        {
+          "name": "Shanghai Daily",
+          "url": "https://www.citynewsservice.cn/articles/shanghaidaily/news/gansu-quake-death-toll-rises-to-62-as-firefighters-rescue-99-3k0e5yzn"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי AP, רעידת האדמה במחוז חוינינג שבצפון־מערב סין הותירה יותר מ־7,000 בני אדם מחוץ לבתיהם.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "ברעידה, שאירעה ב־14 בדצמבר, נהרגו לפחות 62 בני אדם.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "הרשויות הקימו אוהלים עבור מי שנאלצו לעזוב את בתיהם.",
+          "sources": [
+            1,
+            2
           ]
         }
       ]
@@ -123,47 +529,6 @@
       ]
     },
     {
-      "id": "china-gansu-huining-earthquake-december-2026",
-      "type": "report",
-      "topic": "emergencies",
-      "region": "world",
-      "kicker": "רעידת אדמה",
-      "eventDate": "2026-12-14",
-      "title": "לפחות 62 נהרגו ברעידת אדמה בצפון־מערב סין",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f"
-        },
-        {
-          "name": "Shanghai Daily",
-          "url": "https://www.citynewsservice.cn/articles/shanghaidaily/news/gansu-quake-death-toll-rises-to-62-as-firefighters-rescue-99-3k0e5yzn"
-        }
-      ],
-      "facts": [
-        {
-          "text": "הרעידה פגעה לפנות בוקר ב־14 בדצמבר במחוז חוינינג שבגאנסו.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "לפי הרשויות המקומיות נהרגו 60 בני אדם בגאנסו ושניים בנינגשיה השכנה.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "צוותי החילוץ חיפשו לכודים בכפרים שנפגעו בתנאי שלג וקור.",
-          "sources": [
-            1,
-            2
-          ]
-        }
-      ]
-    },
-    {
       "id": "serbia-baric-factory-explosions-december-2026",
       "type": "report",
       "topic": "emergencies",
@@ -198,50 +563,6 @@
           "text": "ב־14 בדצמבר פיצוצים קטנים באתר מנעו באותו שלב מצוותי החירום והחקירה להגיע אליו.",
           "sources": [
             1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "g20-miami-leaders-summit-december-2026",
-      "type": "report",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "פסגת G20",
-      "eventDate": "2026-12-14",
-      "title": "פסגת ה־G20 במיאמי צפויה לעסוק בבינה מלאכותית ובסחר",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d"
-        },
-        {
-          "name": "לשכת ראש ממשלת קנדה",
-          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/08/prime-minister-carney-attend-g20-leaders-summit-miami-strengthen"
-        },
-        {
-          "name": "מועצת האיחוד האירופי",
-          "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
-        }
-      ],
-      "facts": [
-        {
-          "text": "פסגת מנהיגי ה־G20 נקבעה ל־14 ול־15 בדצמבר באזור מיאמי שבפלורידה.",
-          "sources": [
-            1,
-            3
-          ]
-        },
-        {
-          "text": "לפי AP, הדיונים צפויים לעסוק בכללים לשימוש בבינה מלאכותית, בסחר ובמלחמה באוקראינה.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "לשכת ראש ממשלת קנדה הודיעה כי מרק קרני ישתתף בדיוני הפסגה על צמיחה כלכלית, אנרגיה ובינה מלאכותית.",
-          "sources": [
-            2
           ]
         }
       ]
@@ -312,46 +633,6 @@
         },
         {
           "text": "החוק קובע מימון לשנת התקציב כולה לרשות המחוקקת, לבנייה צבאית ולענייני יוצאי צבא.",
-          "sources": [
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
-      "type": "report",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "המלחמה באוקראינה",
-      "eventDate": "2026-12-11",
-      "title": "רוסיה ואוקראינה הודיעו על תמיכה בהפוגות ועל חילופי שבויים",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
-        }
-      ],
-      "facts": [
-        {
-          "text": "לפי ההודעות לאחר שיחות טראמפ עם ולדימיר פוטין ועם וולודימיר זלנסקי, שתי הפוגות מתוכננות ל־31 בדצמבר עד 2 בינואר ול־6 עד 8 בינואר.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "זלנסקי אישר את המתווה לחילופי 1,702 שבויים מכל צד, ויועץ הקרמלין יורי אושקוב אמר שהחילופים מתוכננים ל־15 ול־16 בדצמבר.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "זלנסקי אמר שגם הפוגה בין 24 ל־26 בדצמבר עדיין עומדת לדיון.",
           "sources": [
             1
           ]
@@ -657,40 +938,6 @@
           "text": "החקיקה שאושרה מחזירה לוועדה את ההרכב הקודם, ובכלל זה את ייצוג לשכת עורכי הדין.",
           "sources": [
             1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "uk-cma-meta-whatsapp-ai-agents-investigation-december-2026",
-      "type": "report",
-      "topic": "technology",
-      "region": "world",
-      "kicker": "בריטניה · תחרות בשוק ה־AI",
-      "eventDate": "2026-12-09",
-      "title": "בריטניה פתחה בחקירה נגד מטא על גישת שירותי AI מתחרים לוואטסאפ",
-      "sources": [
-        {
-          "name": "רשות התחרות הבריטית",
-          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0"
-        }
-      ],
-      "facts": [
-        {
-          "text": "רשות התחרות הבריטית הודיעה ב־9 בדצמבר שתבדוק אם מטא הפרה את דיני התחרות כשהגבילה את הגישה לשירותי בינה מלאכותית מתחרים דרך וואטסאפ.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "בתגובה מסרה מטא כי משתמשים יכולים לגשת לשירותי בינה מלאכותית דרך אתרים, חנויות אפליקציות וערוצים נוספים.",
-          "sources": [
-            2
           ]
         }
       ]
