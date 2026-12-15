@@ -14,6 +14,9 @@ const sections = [
 ];
 const sectionButtons = document.querySelector("#section-buttons");
 const feed = document.querySelector("#feed");
+const dayNav = document.querySelector("#day-nav");
+const dateLabel = new Intl.DateTimeFormat("he-IL", { day: "numeric", month: "long", timeZone: "UTC" });
+const weekday = new Intl.DateTimeFormat("he-IL", { weekday: "long", timeZone: "UTC" });
 const feedTitle = document.querySelector("#feed-title");
 const feedStatus = document.querySelector("#feed-status");
 const background = document.querySelector("#background");
@@ -71,9 +74,9 @@ function showSection(id) {
   backgroundLink.hidden = background.hidden;
 
   feed.replaceChildren();
-  const [featured, ...otherStories] = headlines;
-  feed.classList.toggle("single-story", otherStories.length === 0);
-  if (!featured) {
+  dayNav.replaceChildren();
+  dayNav.hidden = !headlines.length;
+  if (!headlines.length) {
     const empty = element("div", "feedback");
     empty.append(element("p", "", "אין ידיעות במדור הזה בגיליון הנוכחי."));
     if (!section.field) {
@@ -86,14 +89,87 @@ function showSection(id) {
     return;
   }
 
-  feed.append(renderStory(featured, true));
-  if (otherStories.length) {
-    const list = element("section", "story-list");
-    list.setAttribute("aria-label", "עוד בגיליון");
-    list.append(...otherStories.map((story) => renderStory(story, false)));
-    feed.append(list);
+  const days = new Map();
+  for (const story of headlines) {
+    const day = story.eventDate || "";
+    if (!days.has(day)) days.set(day, []);
+    days.get(day).push(story);
+  }
+  for (const day of [...days.keys()].sort().reverse()) {
+    const reports = days.get(day);
+    const group = element("section", "news-day");
+    group.id = "day-" + (day || "undated");
+    const date = day && new Date(day);
+    const label = day ? dateLabel.format(date) : "ללא תאריך";
+    const week = day ? weekday.format(date) : "בגיליון";
+    const heading = element("h3", "day-heading", week + " · " + label);
+    heading.id = group.id + "-title";
+    group.setAttribute("aria-labelledby", heading.id);
+    group.append(heading);
+
+    const link = element("a", "day-link");
+    link.href = "#" + group.id;
+    link.append(element("span", "", week), element("strong", "", label));
+    dayNav.append(link);
+
+    const grid = element("div", "story-grid");
+    const leadCount = feed.childElementCount === 0 ? (reports.length >= 5 ? 3 : 1) : 0;
+    if (leadCount) {
+      const leads = element("div", "lead-stories");
+      leads.append(renderStory(reports[0], true));
+      if (leadCount > 1) {
+        const side = element("div", "secondary-leads");
+        side.append(...reports.slice(1, leadCount).map(story => renderStory(story, true)));
+        leads.append(side);
+      }
+      group.append(leads);
+    }
+    grid.append(...reports.slice(leadCount).map(story => renderStory(story, false)));
+    if (grid.childElementCount) group.append(grid);
+    feed.append(group);
+  }
+  updateReadingDay();
+}
+
+function updateReadingDay() {
+  if (!dayNav.children.length) return;
+  const threshold = dayNav.offsetHeight + 16;
+  let current = 0;
+  for (let index = 1; index < feed.children.length; index++) {
+    if (feed.children[index].getBoundingClientRect().top > threshold) break;
+    current = index;
+  }
+  if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1) {
+    current = feed.childElementCount - 1;
+  }
+  const link = dayNav.children[current];
+  const previous = dayNav.querySelector("[aria-current]");
+  if (previous !== link) {
+    previous?.removeAttribute("aria-current");
+    link.setAttribute("aria-current", "date");
+    const bounds = dayNav.getBoundingClientRect();
+    const item = link.getBoundingClientRect();
+    if (item.left < bounds.left || item.right > bounds.right) {
+      dayNav.scrollBy({ left: (item.left + item.right - bounds.left - bounds.right) / 2 });
+    }
   }
 }
+
+let scrollFrame = 0;
+function scheduleReadingDay() {
+  if (scrollFrame) return;
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = 0;
+    updateReadingDay();
+  });
+}
+window.addEventListener("scroll", scheduleReadingDay, { passive: true });
+const resizeObserver = new ResizeObserver(() => {
+  feed.style.setProperty("--day-nav-height", dayNav.offsetHeight + "px");
+  scheduleReadingDay();
+});
+resizeObserver.observe(feed);
+resizeObserver.observe(dayNav);
 
 function renderStory(story, isFeatured) {
   const article = element("article", isFeatured ? "story featured" : "story brief");
@@ -109,11 +185,11 @@ function renderStory(story, isFeatured) {
 
   const copy = element("div", "story-copy");
   copy.append(element("p", "kicker", story.kicker));
-  copy.append(element("h3", "story-title", story.title));
-  const content = isFeatured ? copy : element("details");
-  if (!isFeatured) content.append(element("summary", "", "פרטים ומקורות"));
-  if (story.eventDate) content.append(element("small", "", "תאריך האירוע · " + story.eventDate));
-  for (const fact of story.facts) {
+  copy.append(element(story.type === "report" ? "h4" : "h3", "story-title", story.title));
+  const details = element("details");
+  details.append(element("summary", "", "פרטים ומקורות"));
+  if (story.type === "explainer" && story.eventDate) details.append(element("small", "", "תאריך האירוע · " + story.eventDate));
+  for (const [index, fact] of story.facts.entries()) {
     const line = element("p", "story-fact", fact.text);
     for (const number of fact.sources) {
       const source = story.sources[number - 1];
@@ -121,9 +197,10 @@ function renderStory(story, isFeatured) {
       link.href = source.url;
       line.append(" ", link);
     }
-    content.append(line);
+    if (isFeatured && index === 0) copy.append(line);
+    else details.append(line);
   }
-  if (!isFeatured) copy.append(content);
+  if (details.childElementCount > 1) copy.append(details);
   article.append(copy);
   return article;
 }

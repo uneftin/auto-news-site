@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "revision": 10,
-  "updatedAt": "2026-12-15T12:59:59+02:00",
+  "revision": 11,
+  "updatedAt": "2026-12-15T23:41:09+02:00",
   "stories": [
     {
       "id": "israel-attorney-general-law-repeal-december-2026",
@@ -37,6 +37,107 @@
         },
         {
           "text": "החוק בוטל לפני מועד כניסתו לתוקף, שנקבע ל־1 בינואר 2027.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "image": {
+        "src": "assets/photos/knesset.jpg",
+        "alt": "משכן הכנסת בירושלים, צילום ארכיון"
+      }
+    },
+    {
+      "id": "latet-alternative-poverty-report-2026",
+      "type": "report",
+      "topic": "society",
+      "region": "local",
+      "kicker": "דוח העוני של לתת",
+      "eventDate": "2026-12-15",
+      "title": "לפי מדד לתת, יותר משלושה מיליון ישראלים חיים בעוני",
+      "sources": [
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/local_news/article/hklnjs6lqe"
+        },
+        {
+          "name": "דבר",
+          "url": "https://www.davar1.co.il/712702/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי אומדן הארגון, מספר האנשים החיים בעוני בישראל עלה מ־2.76 מיליון ב־2024 ל־3.02 מיליון ב־2026.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לתת בוחן אם משפחות מצליחות לממן דיור, חינוך, בריאות, מזון והוצאות מחיה בסיסיות.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "המלחמה באוקראינה",
+      "eventDate": "2026-12-15",
+      "title": "רוסיה ואוקראינה הודיעו ששחררו 500 שבויים מכל צד",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי הודעות שתי המדינות, אלף שבויי מלחמה שוחררו ביום שלישי בשלב הראשון של החילופים בגבול עם בלארוס.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "נשיא אוקראינה וולודימיר זלנסקי מסר שכמה מהחיילים שחזרו לאוקראינה היו בשבי מאז 2022.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-november-cpi-rents-2026",
+      "type": "report",
+      "topic": "housing",
+      "region": "local",
+      "kicker": "מדד נובמבר",
+      "eventDate": "2026-12-15",
+      "title": "הלמ״ס מעריכה ששכר הדירה לשוכרים חדשים עלה ב־4.8% בשנה",
+      "sources": [
+        {
+          "name": "וואלה כסף",
+          "url": "https://finance.walla.co.il/item/3879561"
+        }
+      ],
+      "facts": [
+        {
+          "text": "בדירות שבהן התחלף שוכר נאמדה העלייה השנתית ב־4.8%, לעומת 2.6% בדירות שבהן השוכרים חידשו חוזה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "מדד המחירים לצרכן ירד בנובמבר ב־0.2%, וב־12 החודשים שהסתיימו בנובמבר עלה ב־1.4%.",
           "sources": [
             1
           ]
@@ -156,50 +257,6 @@
           "text": "בדבריו לצד קאלאס התייחס לפיד לאלימות מתנחלים בגדה המערבית ולמצב האזרחים ברצועת עזה.",
           "sources": [
             1,
-            2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
-      "type": "report",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "המלחמה באוקראינה",
-      "eventDate": "2026-12-15",
-      "title": "משלחת רוסית הגיעה לבלארוס לקראת חילופי שבויים עם אוקראינה",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
-        },
-        {
-          "name": "AP · הודעת רוסיה על ההפוגות",
-          "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
-        },
-        {
-          "name": "AP · ההודעה הקודמת",
-          "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df"
-        }
-      ],
-      "facts": [
-        {
-          "text": "לפי סוכנות הידיעות הממלכתית של בלארוס, משלחת רוסית הגיעה ב־15 בדצמבר לקראת חילופים שתוכננו ל־15 ול־16 בדצמבר במעבר גבול באזור הומל.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "לפי המתווה שעליו הודיע טראמפ, אמורים להשתחרר 1,702 שבויים מכל צד.",
-          "sources": [
-            1,
-            3
-          ]
-        },
-        {
-          "text": "משרד ההגנה הרוסי הודיע על שלוש הפוגות מתוכננות, ב־24 עד 26 בדצמבר, ב־31 בדצמבר עד 2 בינואר וב־6 עד 8 בינואר.",
-          "sources": [
             2
           ]
         }
