@@ -19,32 +19,39 @@ const dateLabel = new Intl.DateTimeFormat("he-IL", { day: "numeric", month: "lon
 const weekday = new Intl.DateTimeFormat("he-IL", { weekday: "long", timeZone: "UTC" });
 const feedTitle = document.querySelector("#feed-title");
 const feedStatus = document.querySelector("#feed-status");
-const background = document.querySelector("#background");
-const backgroundStories = document.querySelector("#background-stories");
-const backgroundLink = document.querySelector("#background-link");
 const preferences = document.querySelector("#preferences");
 const preferencesButton = document.querySelector("#preferences-button");
 const preferencesForm = document.querySelector("#preferences-form");
+const layoutChoices = preferencesForm.elements.layout;
+const defaultLayout = layoutChoices.value;
+const layouts = new Set(Array.from(layoutChoices, input => input.value));
 const storageNote = document.querySelector(".storage-note");
 
 let stories = [];
 let activeSection = "personal";
-let selectedOptions = readPreferences();
+let settings = readPreferences();
 
 function readPreferences() {
   try {
-    const savedOptions = JSON.parse(localStorage.getItem(storageKey));
-    if (Array.isArray(savedOptions)) {
-      return allOptionIds.filter((id) => savedOptions.includes(id));
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    const options = Array.isArray(saved) ? saved : saved?.options;
+    if (Array.isArray(options)) {
+      return {
+        options: allOptionIds.filter(id => options.includes(id)),
+        layout: layouts.has(saved.layout) ? saved.layout : defaultLayout,
+      };
     }
     const legacyOptions = JSON.parse(localStorage.getItem(legacyStorageKey));
     if (Array.isArray(legacyOptions)) {
-      return allOptionIds.filter((id) => !legacyOptionIds.includes(id) || legacyOptions.includes(id));
+      return {
+        options: allOptionIds.filter(id => !legacyOptionIds.includes(id) || legacyOptions.includes(id)),
+        layout: defaultLayout,
+      };
     }
   } catch {
     // The edition still works when browser storage is unavailable.
   }
-  return allOptionIds;
+  return { options: allOptionIds, layout: defaultLayout };
 }
 
 function element(tag, className, text) {
@@ -57,22 +64,20 @@ function element(tag, className, text) {
 function showSection(id) {
   activeSection = id;
   const section = sections.find((item) => item.id === id);
-  const filtered = stories.filter((story) => {
+  const { options, layout } = settings;
+  const headlines = stories.filter((story) => {
+    if (story.type !== "report") return false;
     if (section.field) return story[section.field] === id;
     const topic = allTopicIds.has(story.topic) ? story.topic : "other";
-    return selectedOptions.includes(topic) && (!story.region || selectedOptions.includes(story.region));
+    return options.includes(topic) && (!story.region || options.includes(story.region));
   });
   for (const button of sectionButtons.children) {
     button.setAttribute("aria-pressed", String(button.dataset.section === id));
   }
   feedTitle.textContent = section.label;
-  const headlines = filtered.filter((story) => story.type === "report");
-  const explainers = filtered.filter((story) => story.type === "explainer");
-  feedStatus.textContent = `${section.label} · ${headlines.length} ידיעות · ${explainers.length} כתבות רקע`;
-  backgroundStories.replaceChildren(...explainers.map((story) => renderStory(story, false)));
-  background.hidden = explainers.length === 0;
-  backgroundLink.hidden = background.hidden;
+  feedStatus.textContent = `${section.label} · ${headlines.length} ידיעות`;
 
+  feed.dataset.layout = layout;
   feed.replaceChildren();
   dayNav.replaceChildren();
   dayNav.hidden = !headlines.length;
@@ -110,10 +115,15 @@ function showSection(id) {
     const link = element("a", "day-link");
     link.href = "#" + group.id;
     link.append(element("span", "", week), element("strong", "", label));
+    link.addEventListener("click", () => setReadingDay(link));
     dayNav.append(link);
 
     const grid = element("div", "story-grid");
-    const leadCount = feed.childElementCount === 0 ? (reports.length >= 5 ? 3 : 1) : 0;
+    let leadCount = 0;
+    if (layout === "days") leadCount = 1;
+    if (layout === "featured" && !feed.childElementCount) {
+      leadCount = reports.length >= 5 ? 3 : 1;
+    }
     if (leadCount) {
       const leads = element("div", "lead-stories");
       leads.append(renderStory(reports[0], true));
@@ -134,24 +144,34 @@ function showSection(id) {
 function updateReadingDay() {
   if (!dayNav.children.length) return;
   const threshold = dayNav.offsetHeight + 16;
-  let current = 0;
+  let lastInRow = 0;
   for (let index = 1; index < feed.children.length; index++) {
     if (feed.children[index].getBoundingClientRect().top > threshold) break;
-    current = index;
+    lastInRow = index;
   }
   if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1) {
-    current = feed.childElementCount - 1;
+    lastInRow = feed.childElementCount - 1;
   }
-  const link = dayNav.children[current];
+
+  // Several dates can share a row. Keep an explicitly selected date on that row.
+  const rowTop = feed.children[lastInRow].offsetTop;
+  let firstInRow = lastInRow;
+  while (firstInRow > 0 && feed.children[firstInRow - 1].offsetTop === rowTop) firstInRow--;
+  for (let index = firstInRow; index <= lastInRow; index++) {
+    if (dayNav.children[index].hasAttribute("aria-current")) return;
+  }
+  setReadingDay(dayNav.children[firstInRow]);
+}
+
+function setReadingDay(link) {
   const previous = dayNav.querySelector("[aria-current]");
-  if (previous !== link) {
-    previous?.removeAttribute("aria-current");
-    link.setAttribute("aria-current", "date");
-    const bounds = dayNav.getBoundingClientRect();
-    const item = link.getBoundingClientRect();
-    if (item.left < bounds.left || item.right > bounds.right) {
-      dayNav.scrollBy({ left: (item.left + item.right - bounds.left - bounds.right) / 2 });
-    }
+  if (previous === link) return;
+  previous?.removeAttribute("aria-current");
+  link.setAttribute("aria-current", "date");
+  const bounds = dayNav.getBoundingClientRect();
+  const item = link.getBoundingClientRect();
+  if (item.left < bounds.left || item.right > bounds.right) {
+    dayNav.scrollBy({ left: (item.left + item.right - bounds.left - bounds.right) / 2 });
   }
 }
 
@@ -185,10 +205,9 @@ function renderStory(story, isFeatured) {
 
   const copy = element("div", "story-copy");
   copy.append(element("p", "kicker", story.kicker));
-  copy.append(element(story.type === "report" ? "h4" : "h3", "story-title", story.title));
+  copy.append(element("h4", "story-title", story.title));
   const details = element("details");
   details.append(element("summary", "", "פרטים ומקורות"));
-  if (story.type === "explainer" && story.eventDate) details.append(element("small", "", "תאריך האירוע · " + story.eventDate));
   for (const [index, fact] of story.facts.entries()) {
     const line = element("p", "story-fact", fact.text);
     for (const number of fact.sources) {
@@ -206,8 +225,9 @@ function renderStory(story, isFeatured) {
 }
 
 function openPreferences() {
-  for (const input of preferencesForm.querySelectorAll("input")) {
-    input.checked = selectedOptions.includes(input.value);
+  layoutChoices.value = settings.layout;
+  for (const input of preferencesForm.querySelectorAll('[name="option"]')) {
+    input.checked = settings.options.includes(input.value);
   }
   preferences.showModal();
 }
@@ -219,7 +239,6 @@ for (const section of sections) {
   button.addEventListener("click", () => showSection(section.id));
   sectionButtons.append(button);
 }
-sectionButtons.append(backgroundLink);
 
 function renderPreferenceOptions(selector, options) {
   const container = document.querySelector(selector);
@@ -242,9 +261,14 @@ preferencesButton.disabled = false;
 document.querySelector("#cancel-preferences").addEventListener("click", () => preferences.close());
 preferencesForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  selectedOptions = new FormData(preferencesForm).getAll("option");
+  const data = new FormData(preferencesForm);
+  const layout = data.get("layout");
+  settings = {
+    options: data.getAll("option"),
+    layout: layouts.has(layout) ? layout : defaultLayout,
+  };
   try {
-    localStorage.setItem(storageKey, JSON.stringify(selectedOptions));
+    localStorage.setItem(storageKey, JSON.stringify(settings));
   } catch {
     storageNote.textContent = "הדפדפן שומר את הבחירה רק כל עוד הגיליון פתוח.";
   }

@@ -23,9 +23,7 @@
         </div>
       </div>
       <nav class="sections" aria-label="מדורי הגיליון">
-        <div id="section-buttons" class="section-buttons">
-          <a id="background-link" class="section-button" href="#background" hidden>רקע והסברים</a>
-        </div>
+        <div id="section-buttons" class="section-buttons"></div>
       </nav>
     </header>
     <main id="main" tabindex="-1">
@@ -35,10 +33,6 @@
         <h2 id="headlines-title" class="section-heading">החדשות המרכזיות</h2>
         <nav id="day-nav" aria-label="ימי הגיליון" hidden></nav>
         <div id="feed"></div>
-      </section>
-      <section id="background" class="background" aria-labelledby="background-title" hidden>
-        <h2 id="background-title" class="section-heading">רקע והסברים</h2>
-        <div id="background-stories" class="background-stories"></div>
       </section>
       <noscript><p class="feedback">יש לאפשר JavaScript כדי להציג ולסנן את הגיליון.</p></noscript>
     </main>
@@ -65,6 +59,23 @@
         <button class="quiet-button" id="cancel-preferences" type="button">סגירה</button>
       </div>
       <div class="preferences-scroll">
+        <fieldset>
+          <legend>תצוגת הכתבות</legend>
+          <div class="layout-options">
+            <label class="topic-option layout-option">
+              <input type="radio" name="layout" value="featured" checked>
+              <span><strong>כתבה מובילה</strong><small>הידיעות המרכזיות בגדול, עם כרטיסים קטנים מתחת.</small></span>
+            </label>
+            <label class="topic-option layout-option">
+              <input type="radio" name="layout" value="grid">
+              <span><strong>כרטיסים לפי יום</strong><small>שורות של כרטיסי כתבות תחת כל תאריך.</small></span>
+            </label>
+            <label class="topic-option layout-option">
+              <input type="radio" name="layout" value="days">
+              <span><strong>ימים זה לצד זה</strong><small>מסגרת אחת לכל יום ובה כל הידיעות שלו.</small></span>
+            </label>
+          </div>
+        </fieldset>
         <fieldset>
           <legend>נושאים בגיליון ״בשבילי״</legend>
           <div id="topic-options" class="topic-options"></div>
