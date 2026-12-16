@@ -1,8 +1,180 @@
 {
   "mode": "live",
-  "revision": 11,
-  "updatedAt": "2026-12-15T23:41:09+02:00",
+  "revision": 12,
+  "updatedAt": "2026-12-16T14:36:20+02:00",
   "stories": [
+    {
+      "id": "eu-general-court-nvidia-run-ai-referral-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "local",
+      "kicker": "תחרות בתחום ה־AI",
+      "eventDate": "2026-12-16",
+      "title": "בית המשפט של האיחוד האירופי ביטל את ההחלטה לבדוק את רכישת Run:ai בידי אנבידיה",
+      "sources": [
+        {
+          "name": "בית המשפט של האיחוד האירופי",
+          "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf"
+        },
+        {
+          "name": "רויטרס",
+          "url": "https://live.euronext.com/en/financial-news/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup"
+        }
+      ],
+      "facts": [
+        {
+          "text": "בית המשפט הכללי של האיחוד קבע שרשות התחרות האיטלקית פנתה לנציבות האירופית אחרי שחלף המועד להגשת הבקשה לבדוק את העסקה.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Run:ai היא חברה ישראלית שמפתחת תוכנה לניהול השימוש במעבדים גרפיים.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "image": {
+        "src": "assets/photos/chip.jpg",
+        "alt": "שבב מחשב, תמונת המחשה"
+      }
+    },
+    {
+      "id": "instinct-whatsapp-access-restrictions-israel-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "local",
+      "kicker": "צו זמני נגד מטא",
+      "eventDate": "2026-12-16",
+      "title": "בית הדין לתחרות אסר זמנית על מטא להוסיף הגבלות על סוכני AI בוואטסאפ בישראל",
+      "sources": [
+        {
+          "name": "כלכליסט",
+          "url": "https://www.calcalist.co.il/calcalistech/article/bjk432yzqe"
+        },
+        {
+          "name": "N12",
+          "url": "https://www.mako.co.il/nexter-news/Article-87c1012bdbd72a1033.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הצו נוגע בין היתר לאינסטינקט ואוסר על צעדים כמו ניתוק מהשירות או העלאת תעריפים שעלולה לפגוע בפעילות הסוכנים.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "הצו בתוקף עד להחלטה אחרת. בית הדין קבע דיון בבקשה ל־24 בדצמבר.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jerusalem-protest-assaults-police-investigation-december-2026",
+      "type": "report",
+      "topic": "law-crime",
+      "region": "local",
+      "kicker": "חקירת התקיפות בירושלים",
+      "eventDate": "2026-12-16",
+      "title": "המשטרה הקימה צוות חקירה בעקבות התקיפות בהפגנה בירושלים",
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/crime/article/22076652"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/police-form-task-force-to-identify-people-who-attacked-cops-civilians-at-jerusalem-riot-last-night/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי המשטרה, הצוות יבדוק תיעוד ועדויות כדי לאתר את מי שתקפו נהגים, אזרחים ושוטרים בכניסה לעיר במהלך המחאה ב־15 בדצמבר.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "המשטרה הודיעה שעצרה ארבעה חשודים במהלך המחאה, שלושה בחשד לתקיפת שוטרים ואחד בחשד לתקיפת אזרח.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "חילופי שבויים",
+      "eventDate": "2026-12-16",
+      "title": "החל השלב השני של חילופי השבויים בין רוסיה לאוקראינה",
+      "sources": [
+        {
+          "name": "רויטרס",
+          "url": "https://www.devdiscourse.com/article/international/4022056-operation-under-way-to-free-more-prisoners-in-biggest-ukraine-russia-swap"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
+        }
+      ],
+      "facts": [
+        {
+          "text": "השלב השני יצא לדרך בבלארוס ב־16 בדצמבר, בנוכחות שליחי ארה״ב סטיב ויטקוף וג׳ארד קושנר.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "בשלב הראשון, שנערך יום קודם, שחררה כל אחת מהמדינות 500 שבויי מלחמה.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caesarstone-chapter-11-december-2026",
+      "type": "report",
+      "topic": "business",
+      "region": "local",
+      "kicker": "תעשייה ישראלית",
+      "eventDate": "2026-12-16",
+      "title": "אבן קיסר הגישה בקשה להגנה מפני נושים בארה״ב",
+      "sources": [
+        {
+          "name": "דיווח אבן קיסר ל־SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1504379/000117891326005736/zk2636649.htm"
+        },
+        {
+          "name": "ice",
+          "url": "https://www.ice.co.il/finance/news/article/1141616"
+        }
+      ],
+      "facts": [
+        {
+          "text": "יצרנית המשטחים הישראלית ושלוש חברות בנות הגישו את הבקשות לפי פרק 11 בבית משפט לפשיטות רגל בדלאוור.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "אבן קיסר הודיעה שבכוונתה למכור את פעילותה במסגרת ההליך ולהמשיך לפעול בינתיים.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
     {
       "id": "israel-attorney-general-law-repeal-december-2026",
       "type": "report",
@@ -76,40 +248,6 @@
           "text": "לתת בוחן אם משפחות מצליחות לממן דיור, חינוך, בריאות, מזון והוצאות מחיה בסיסיות.",
           "sources": [
             1,
-            2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
-      "type": "report",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "המלחמה באוקראינה",
-      "eventDate": "2026-12-15",
-      "title": "רוסיה ואוקראינה הודיעו ששחררו 500 שבויים מכל צד",
-      "sources": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
-        }
-      ],
-      "facts": [
-        {
-          "text": "לפי הודעות שתי המדינות, אלף שבויי מלחמה שוחררו ביום שלישי בשלב הראשון של החילופים בגבול עם בלארוס.",
-          "sources": [
-            1,
-            2
-          ]
-        },
-        {
-          "text": "נשיא אוקראינה וולודימיר זלנסקי מסר שכמה מהחיילים שחזרו לאוקראינה היו בשבי מאז 2022.",
-          "sources": [
             2
           ]
         }
@@ -501,45 +639,6 @@
           "text": "הרשויות הקימו אוהלים עבור מי שנאלצו לעזוב את בתיהם.",
           "sources": [
             1,
-            2
-          ]
-        }
-      ]
-    },
-    {
-      "id": "instinct-whatsapp-access-restrictions-israel-december-2026",
-      "type": "report",
-      "topic": "technology",
-      "region": "local",
-      "kicker": "תחרות דיגיטלית",
-      "eventDate": "2026-12-13",
-      "title": "רשות התחרות ביקשה לעצור את חסימת Instinct בוואטסאפ בישראל",
-      "sources": [
-        {
-          "name": "כלכליסט",
-          "url": "https://www.calcalist.co.il/local_news/article/sk11z1uhexe"
-        },
-        {
-          "name": "Techwire",
-          "url": "https://www.techwire.co.il/article/meta-whatsapp-instinct-block-competition-authority-injunction"
-        }
-      ],
-      "facts": [
-        {
-          "text": "ב־13 בדצמבר הגישה רשות התחרות לבית הדין לתחרות בקשה לצו זמני נגד החסימה.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "מטא תכננה להגביל מ־14 בדצמבר את הגישה של עוזרי בינה מלאכותית חיצוניים, ובהם Instinct, לממשק העסקי של וואטסאפ בישראל.",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "לפי דיווח Techwire מ־14 בדצמבר, טרם דווח על החלטה בבקשה.",
-          "sources": [
             2
           ]
         }
