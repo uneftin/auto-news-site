@@ -1,8 +1,185 @@
 {
   "mode": "live",
-  "revision": 12,
-  "updatedAt": "2026-12-16T14:36:20+02:00",
+  "revision": 13,
+  "updatedAt": "2026-12-17T13:44:50+02:00",
   "stories": [
+    {
+      "id": "broadcasting-law-repeal-committee",
+      "type": "report",
+      "topic": "politics",
+      "region": "local",
+      "kicker": "חקיקה · תקשורת",
+      "eventDate": "2026-12-17",
+      "title": "הכנסת אישרה סופית את ביטול חוק השידורים",
+      "sources": [
+        {
+          "name": "דבר",
+          "url": "https://www.davar1.co.il/713201/"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/politics/383966411"
+        }
+      ],
+      "facts": [
+        {
+          "text": "הביטול אושר בקריאה שנייה ושלישית בלילה שבין 16 ל־17 בדצמבר, עם 58 תומכים ו־42 מתנגדים.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "החוק שבוטל קבע שתוקם רשות אחת במקום הרשות השנייה ומועצת הכבלים והלוויין, ושרישום יחליף את חובת הרישוי לספקי שידורים.",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "image": {
+        "src": "assets/photos/knesset.jpg",
+        "alt": "משכן הכנסת בירושלים, צילום ארכיון"
+      }
+    },
+    {
+      "id": "west-bank-housing-plans-december-16-2026",
+      "type": "report",
+      "topic": "housing",
+      "region": "local",
+      "kicker": "תכנון ובנייה",
+      "eventDate": "2026-12-16",
+      "title": "מועצת התכנון העליונה קידמה תוכניות בנייה בהתנחלויות בגדה המערבית",
+      "sources": [
+        {
+          "name": "שלום עכשיו",
+          "url": "https://peacenow.org.il/en/the-higher-planning-council-approved-the-advancement-of-3104-housing-units-in-the-settlements"
+        },
+        {
+          "name": "רויטרס",
+          "url": "https://www.marketscreener.com/news/israel-approves-the-advancement-of-new-settlement-plans-in-occupied-west-bank-ce7850dcdd8ef723"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי המעקב של שלום עכשיו, ההחלטות מ־16 בדצמבר נוגעות לתוכניות עם 3,104 יחידות דיור בשלבי תכנון שונים.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "בין התוכניות, 560 יחידות בהר גילה קיבלו אישור סופי, ותוכנית ל־512 יחידות באפרת אושרה להפקדה.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-states-frontier-ai-lawsuit-december-2026",
+      "type": "report",
+      "topic": "technology",
+      "region": "world",
+      "kicker": "פיקוח על בינה מלאכותית",
+      "eventDate": "2026-12-16",
+      "title": "ארבע מדינות בארה״ב תבעו חברות AI בדרישה לבדיקות בטיחות עצמאיות",
+      "sources": [
+        {
+          "name": "משרד המשפטים של ניו מקסיקו",
+          "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "התביעה הוגשה ב־16 בדצמבר לבית משפט פדרלי ברוד איילנד נגד חברות ובהן OpenAI, אנתרופיק, גוגל, מטא ו־DeepSeek.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "התובעות ביקשו לעצור זמנית אימון והפצה של מודלים חדשים שמסווגים בסיכון גבוה, עד שבדיקות עצמאיות יאמתו שהם בטוחים.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu-india-free-trade-agreement-signature-december-2026",
+      "type": "report",
+      "topic": "economy",
+      "region": "world",
+      "kicker": "סחר בינלאומי",
+      "eventDate": "2026-12-16",
+      "title": "האיחוד האירופי והודו חתמו על הסכם סחר חופשי",
+      "sources": [
+        {
+          "name": "הנציבות האירופית",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2838/IP_26_2838_EN.pdf"
+        },
+        {
+          "name": "מרשם ההסכמים של האיחוד האירופי",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023"
+        }
+      ],
+      "facts": [
+        {
+          "text": "ההסכם נחתם בבריסל ב־16 בדצמבר וכולל הפחתת מכסים על מוצרים הנסחרים בין הצדדים.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "לאחר החתימה ההסכם עוד טעון את הסכמת הפרלמנט האירופי.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
+      "type": "report",
+      "topic": "international-relations",
+      "region": "world",
+      "kicker": "חילופי שבויים",
+      "eventDate": "2026-12-16",
+      "title": "רוסיה ואוקראינה דיווחו על חזרת 502 שבויים מכל צד בשלב השני של החילופים",
+      "sources": [
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
+        }
+      ],
+      "facts": [
+        {
+          "text": "לפי הודעות הצדדים, החילופים ב־16 בדצמבר החזירו 502 בני אדם לאוקראינה ומספר זהה לרוסיה.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "ביום הראשון, 15 בדצמבר, שחררה כל מדינה 500 שבויי מלחמה.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
     {
       "id": "eu-general-court-nvidia-run-ai-referral-december-2026",
       "type": "report",
@@ -103,39 +280,6 @@
           "text": "המשטרה הודיעה שעצרה ארבעה חשודים במהלך המחאה, שלושה בחשד לתקיפת שוטרים ואחד בחשד לתקיפת אזרח.",
           "sources": [
             1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "russia-ukraine-holiday-truce-prisoner-exchange-december-2026",
-      "type": "report",
-      "topic": "international-relations",
-      "region": "world",
-      "kicker": "חילופי שבויים",
-      "eventDate": "2026-12-16",
-      "title": "החל השלב השני של חילופי השבויים בין רוסיה לאוקראינה",
-      "sources": [
-        {
-          "name": "רויטרס",
-          "url": "https://www.devdiscourse.com/article/international/4022056-operation-under-way-to-free-more-prisoners-in-biggest-ukraine-russia-swap"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
-        }
-      ],
-      "facts": [
-        {
-          "text": "השלב השני יצא לדרך בבלארוס ב־16 בדצמבר, בנוכחות שליחי ארה״ב סטיב ויטקוף וג׳ארד קושנר.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "בשלב הראשון, שנערך יום קודם, שחררה כל אחת מהמדינות 500 שבויי מלחמה.",
-          "sources": [
-            2
           ]
         }
       ]
@@ -1200,44 +1344,6 @@
           "text": "אפשר להגיש הערות לטיוטה עד 31 בינואר 2027.",
           "sources": [
             1
-          ]
-        }
-      ]
-    },
-    {
-      "id": "broadcasting-law-repeal-committee",
-      "topic": "politics",
-      "region": "local",
-      "kicker": "חקיקה · תקשורת",
-      "eventDate": "2026-12-07",
-      "title": "הצעת הביטול של חוק השידורים הונחה להצבעה סופית בכנסת",
-      "type": "report",
-      "sources": [
-        {
-          "name": "הכנסת · הודעת הוועדה",
-          "url": "https://main.knesset.gov.il/News/PressReleases/Pages/press02122026p.aspx"
-        },
-        {
-          "name": "תיעוד מליאת הכנסת",
-          "url": "https://www.polyfact.com/videos/il-knesset-96515-vod"
-        },
-        {
-          "name": "פומבי · מעקב חקיקה",
-          "url": "https://public.org.il/bills/2245767"
-        }
-      ],
-      "facts": [
-        {
-          "text": "הוועדה המיוחדת אישרה ב־2 בדצמבר לקדם את ההצעה לבטל את רפורמת השידורים שאושרה בכנסת הקודמת.",
-          "sources": [
-            1
-          ]
-        },
-        {
-          "text": "ב־7 בדצמבר הונחה ההצעה על שולחן הכנסת לקריאה שנייה ושלישית.",
-          "sources": [
-            2,
-            3
           ]
         }
       ]
